@@ -164,7 +164,9 @@ for s in SPECIES:
     peak = max(v, key=lambda y: v[y])
     old = sum(n for y, n in v.items() if y < SWITCH) + UNDATED.get(s, 0) if s != "Bowhead" else ""
     new = sum(n for y, n in v.items() if y >= SWITCH)
-    rows.append([s, (old or 0) + new, old, new, peak if s != "Unspecified" else "", v[peak] if s != "Unspecified" else "",
+    # no peak for gray and bowhead whales: most were killed in subsistence hunts, which are missing before 1986
+    has_peak = s not in ("Unspecified", "Gray", "Bowhead")
+    rows.append([s, (old or 0) + new, old, new, peak if has_peak else "", v[peak] if has_peak else "",
                  max(y for y in v if v[y]), v[newest]])
 rows.sort(key=lambda r: (r[0] == "Unspecified", -r[1]))
 write("species.csv", ["species", "whales_killed_since_1900", "killed_1900_to_1985", "killed_since_1986", "peak_year", "killed_in_peak_year",

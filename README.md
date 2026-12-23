@@ -16,7 +16,7 @@ Updated annually, after Our World in Data's release around the end of May (see U
 - `data/world-species.csv`: one row per year and species. Split north and south of the equator up to 1985, as is `world.csv`.
 - `data/countries.csv`: one row per country and year since 1986, split into commercial, subsistence, special permit (scientific), illegal and unclassified.
 - `data/catches.csv`: the same, by species.
-- `data/species.csv`: totals and peak year for each species.
+- `data/species.csv`: totals and peak year for each species. No peak is given for gray and bowhead whales, because their subsistence hunts are missing before 1986 and most of their catch was in those hunts.
 
 The world files already include the countries, so don't add them together.
 
@@ -24,7 +24,7 @@ The world files already include the countries, so don't add them together.
 
 - **The count changes in 1986.** Up to 1985 it covers industrial whaling only. From 1986 it adds subsistence hunts, 200 to 400 whales a year, and whales killed but lost at sea.
 - **Only large whales are counted**, from minke whales up. Pilot whales and dolphins, such as those killed in the Faroe Islands, are left out, and so are whales caught by accident in fishing nets.
-- **The Soviet Union hid about a third of its catch.** The paper used here puts it at 534,000 whales, 179,000 of them never reported. The yearly figures are corrected for this, except for about 10,800 whales with no known year, which are in `species.csv` only.
+- **The Soviet Union hid about a third of its catch.** The paper used here puts it at 534,000 whales, 179,000 of them never reported. The yearly figures are corrected for this, except for about 10,800 whales that the paper gives only as a sum, which are in `species.csv` only.
 - **Some Japanese figures are known to be false.** The paper could not correct them; coastal sperm whale catches are the worst.
 - **The paper gives two figures for 1964**: 69,000 in its text and 82,000 in its tables. We use the tables, which match its totals for the decade.
 - **Indonesia stops in 2021**, after three years at exactly 18 whales. Later years are missing, so the newest world totals may be slightly low.
@@ -34,7 +34,7 @@ The world files already include the countries, so don't add them together.
 - **1900–1985:** Robert C. Rocha Jr., Phillip J. Clapham and Yulia V. Ivashchenko, [Emptying the Oceans: A Summary of Industrial Whaling Catches in the 20th Century](https://spo.nmfs.noaa.gov/content/emptying-oceans-summary-industrial-whaling-catches-20th-century), *Marine Fisheries Review* 76(4), 2014, tables 4 and 5.
 - **From 1986:** the International Whaling Commission's [total catches](https://iwc.int/management-and-conservation/whaling/total-catches), from the copy [processed by Our World in Data](https://ourworldindata.org/grapher/whale-catch).
 
-Licence: CC BY 4.0 for Our World in Data's work. Its [terms](https://ourworldindata.org/faqs) say "Our charts, articles, and data are licensed under CC BY, unless stated otherwise", and add: "Third-party materials, including some charts and data, are subject to third-party licenses." It [lists](https://github.com/owid/etl/blob/master/snapshots/iwc/2026-05-29/whaling_total_catches.xlsx.dvc) the Commission's table as "Copyright © International Whaling Commission 2026" and the paper as "Public domain". The Commission's site refuses automated visits, so we have not read its own terms. Credit all three sources. DataHub joined the two series and worked out the totals.
+Licence: CC BY 4.0 for Our World in Data's work. Its [terms](https://ourworldindata.org/faqs) say "Our charts, articles, and data are licensed under CC BY, unless stated otherwise", and add: "Third-party materials, including some charts and data, are subject to third-party licenses." It [lists](https://github.com/owid/etl/blob/master/snapshots/iwc/2026-05-29/whaling_total_catches.xlsx.dvc) the Commission's table as "Copyright © International Whaling Commission 2026" and the [paper](https://github.com/owid/etl/blob/master/snapshots/biodiversity/2026-05-29/historic_whaling_rocha_et_al.xlsx.dvc) as "Public domain". That is Our World in Data's label; we found no terms on the publisher's own page. The Commission's site refuses automated visits, so we have not read its own terms. Credit all three sources. DataHub joined the two series, as Our World in Data also does, and worked out the totals.
 
 ## Upkeep
 

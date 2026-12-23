@@ -468,7 +468,7 @@
           {
             "name": "peak_year",
             "type": "integer",
-            "description": "Year with the most killed. Blank for unspecified whales."
+            "description": "Year with the most killed. Blank for unspecified whales, and for gray and bowhead whales, whose subsistence hunts are missing before 1986."
           },
           {
             "name": "killed_in_peak_year",
@@ -503,7 +503,7 @@
     {
       "name": "whales-killed-per-year",
       "title": "Whaling killed 82,000 whales in 1964. In 2024 it killed about 1,100",
-      "description": "Large whales killed each year. Blue whales peaked first, at nearly 31,000 in 1930. More than 22,000 fin whales were killed every year of the 1950s, and 36,000 sperm whales in 1966. Subsistence hunts are counted from 1986; a commercial whaling ban began with the 1985/86 season.",
+      "description": "Large whales killed each year. Of the three species shown, blue whales peaked first, at nearly 31,000 in 1930. More than 22,000 fin whales were killed every year of the 1950s, and 36,000 sperm whales in 1966. Subsistence hunts are counted from 1986; a commercial whaling ban began with the 1985/86 season.",
       "resources": [
         "world-species"
       ],
