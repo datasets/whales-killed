@@ -26,7 +26,7 @@ The world files already include the countries, so don't add them together.
 - **Only large whales are counted**, from minke whales up. Pilot whales and dolphins, such as those killed in the Faroe Islands, are left out, and so are whales caught by accident in fishing nets.
 - **The Soviet Union hid about a third of its catch.** The paper used here puts it at 534,000 whales, 179,000 of them never reported. The yearly figures are corrected for this, except for about 10,800 whales that the paper gives only as a sum, which are in `species.csv` only.
 - **Some Japanese figures are known to be false.** The paper could not correct them; coastal sperm whale catches are the worst.
-- **The paper gives two figures for 1964**: 69,000 in its text and 82,000 in its tables. We use the tables, which match its totals for the decade.
+- **The paper gives two figures for 1964**: 69,000 in its text, which would make 1960 the peak, and 82,000 in its tables. We use the tables. The text seems to leave out the Soviet catch in the North Pacific: a [2013 study](https://journal.iwc.int/index.php/jcrm/article/view/556) puts that at 12,727 whales, and the two figures are 12,728 apart.
 - **Indonesia stops in 2021**, after three years at exactly 18 whales. Later years are missing, so the newest world totals may be slightly low.
 
 ## Source and licence
