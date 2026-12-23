@@ -1,0 +1,533 @@
+country,year,type,species,whales_killed
+Canada,1991,aboriginal subsistence,Bowhead,1
+Canada,1994,aboriginal subsistence,Bowhead,1
+Canada,1996,aboriginal subsistence,Bowhead,2
+Canada,1998,aboriginal subsistence,Bowhead,1
+Canada,2000,aboriginal subsistence,Bowhead,1
+Canada,2002,aboriginal subsistence,Bowhead,1
+Canada,2005,aboriginal subsistence,Bowhead,1
+Canada,2008,aboriginal subsistence,Bowhead,4
+Canada,2009,aboriginal subsistence,Bowhead,4
+Canada,2010,aboriginal subsistence,Bowhead,4
+Canada,2011,aboriginal subsistence,Bowhead,3
+Canada,2012,aboriginal subsistence,Bowhead,3
+Canada,2013,aboriginal subsistence,Bowhead,3
+Canada,2014,aboriginal subsistence,Bowhead,2
+Canada,2015,aboriginal subsistence,Bowhead,2
+Canada,2016,aboriginal subsistence,Bowhead,2
+Canada,2017,aboriginal subsistence,Bowhead,1
+Canada,2018,aboriginal subsistence,Bowhead,3
+Canada,2019,aboriginal subsistence,Bowhead,4
+Canada,2020,aboriginal subsistence,Bowhead,1
+Canada,2021,aboriginal subsistence,Bowhead,2
+Canada,2022,aboriginal subsistence,Bowhead,3
+Canada,2023,aboriginal subsistence,Bowhead,3
+Canada,2024,aboriginal subsistence,Bowhead,2
+Greenland (Denmark),1986,aboriginal subsistence,Fin,9
+Greenland (Denmark),1986,aboriginal subsistence,Minke,147
+Greenland (Denmark),1987,aboriginal subsistence,Fin,9
+Greenland (Denmark),1987,aboriginal subsistence,Minke,90
+Greenland (Denmark),1988,aboriginal subsistence,Fin,9
+Greenland (Denmark),1988,aboriginal subsistence,Humpback,1
+Greenland (Denmark),1988,aboriginal subsistence,Sei,4
+Greenland (Denmark),1988,aboriginal subsistence,Minke,119
+Greenland (Denmark),1989,aboriginal subsistence,Fin,14
+Greenland (Denmark),1989,aboriginal subsistence,Humpback,2
+Greenland (Denmark),1989,aboriginal subsistence,Sei,2
+Greenland (Denmark),1989,aboriginal subsistence,Minke,73
+Greenland (Denmark),1990,aboriginal subsistence,Fin,20
+Greenland (Denmark),1990,aboriginal subsistence,Humpback,1
+Greenland (Denmark),1990,aboriginal subsistence,Minke,92
+Greenland (Denmark),1991,aboriginal subsistence,Fin,18
+Greenland (Denmark),1991,aboriginal subsistence,Humpback,1
+Greenland (Denmark),1991,aboriginal subsistence,Minke,106
+Greenland (Denmark),1992,aboriginal subsistence,Fin,22
+Greenland (Denmark),1992,aboriginal subsistence,Humpback,1
+Greenland (Denmark),1992,aboriginal subsistence,Minke,118
+Greenland (Denmark),1993,aboriginal subsistence,Fin,14
+Greenland (Denmark),1993,aboriginal subsistence,Minke,116
+Greenland (Denmark),1994,aboriginal subsistence,Fin,22
+Greenland (Denmark),1994,aboriginal subsistence,Minke,109
+Greenland (Denmark),1995,aboriginal subsistence,Fin,12
+Greenland (Denmark),1995,aboriginal subsistence,Minke,162
+Greenland (Denmark),1996,aboriginal subsistence,Fin,19
+Greenland (Denmark),1996,aboriginal subsistence,Humpback,1
+Greenland (Denmark),1996,aboriginal subsistence,Minke,179
+Greenland (Denmark),1997,aboriginal subsistence,Fin,13
+Greenland (Denmark),1997,aboriginal subsistence,Minke,162
+Greenland (Denmark),1998,aboriginal subsistence,Fin,11
+Greenland (Denmark),1998,aboriginal subsistence,Minke,176
+Greenland (Denmark),1999,aboriginal subsistence,Fin,9
+Greenland (Denmark),1999,aboriginal subsistence,Humpback,2
+Greenland (Denmark),1999,aboriginal subsistence,Minke,187
+Greenland (Denmark),2000,aboriginal subsistence,Fin,7
+Greenland (Denmark),2000,aboriginal subsistence,Minke,155
+Greenland (Denmark),2001,aboriginal subsistence,Fin,8
+Greenland (Denmark),2001,aboriginal subsistence,Humpback,2
+Greenland (Denmark),2001,aboriginal subsistence,Minke,156
+Greenland (Denmark),2002,aboriginal subsistence,Fin,13
+Greenland (Denmark),2002,aboriginal subsistence,Humpback,2
+Greenland (Denmark),2002,aboriginal subsistence,Minke,149
+Greenland (Denmark),2003,aboriginal subsistence,Fin,9
+Greenland (Denmark),2003,aboriginal subsistence,Humpback,1
+Greenland (Denmark),2003,aboriginal subsistence,Minke,199
+Greenland (Denmark),2004,aboriginal subsistence,Fin,13
+Greenland (Denmark),2004,aboriginal subsistence,Humpback,1
+Greenland (Denmark),2004,aboriginal subsistence,Minke,190
+Greenland (Denmark),2005,aboriginal subsistence,Fin,13
+Greenland (Denmark),2005,aboriginal subsistence,Minke,180
+Greenland (Denmark),2006,aboriginal subsistence,Fin,11
+Greenland (Denmark),2006,aboriginal subsistence,Humpback,1
+Greenland (Denmark),2006,aboriginal subsistence,Sei,1
+Greenland (Denmark),2006,aboriginal subsistence,Minke,184
+Greenland (Denmark),2007,aboriginal subsistence,Fin,12
+Greenland (Denmark),2007,aboriginal subsistence,Minke,169
+Greenland (Denmark),2008,aboriginal subsistence,Fin,14
+Greenland (Denmark),2008,aboriginal subsistence,Minke,154
+Greenland (Denmark),2009,aboriginal subsistence,Fin,10
+Greenland (Denmark),2009,aboriginal subsistence,Minke,168
+Greenland (Denmark),2009,aboriginal subsistence,Bowhead,3
+Greenland (Denmark),2010,aboriginal subsistence,Fin,6
+Greenland (Denmark),2010,aboriginal subsistence,Humpback,9
+Greenland (Denmark),2010,aboriginal subsistence,Minke,196
+Greenland (Denmark),2010,aboriginal subsistence,Bowhead,3
+Greenland (Denmark),2011,aboriginal subsistence,Fin,5
+Greenland (Denmark),2011,aboriginal subsistence,Humpback,8
+Greenland (Denmark),2011,aboriginal subsistence,Minke,189
+Greenland (Denmark),2011,aboriginal subsistence,Bowhead,1
+Greenland (Denmark),2012,aboriginal subsistence,Fin,5
+Greenland (Denmark),2012,aboriginal subsistence,Humpback,10
+Greenland (Denmark),2012,aboriginal subsistence,Minke,152
+Greenland (Denmark),2013,aboriginal subsistence,Fin,9
+Greenland (Denmark),2013,aboriginal subsistence,Humpback,8
+Greenland (Denmark),2013,aboriginal subsistence,Minke,181
+Greenland (Denmark),2014,aboriginal subsistence,Fin,12
+Greenland (Denmark),2014,aboriginal subsistence,Humpback,7
+Greenland (Denmark),2014,aboriginal subsistence,Minke,157
+Greenland (Denmark),2015,aboriginal subsistence,Fin,12
+Greenland (Denmark),2015,aboriginal subsistence,Humpback,6
+Greenland (Denmark),2015,aboriginal subsistence,Minke,139
+Greenland (Denmark),2015,aboriginal subsistence,Bowhead,1
+Greenland (Denmark),2016,aboriginal subsistence,Fin,9
+Greenland (Denmark),2016,aboriginal subsistence,Humpback,5
+Greenland (Denmark),2016,aboriginal subsistence,Minke,163
+Greenland (Denmark),2017,aboriginal subsistence,Fin,8
+Greenland (Denmark),2017,aboriginal subsistence,Humpback,2
+Greenland (Denmark),2017,aboriginal subsistence,Minke,143
+Greenland (Denmark),2018,aboriginal subsistence,Fin,7
+Greenland (Denmark),2018,aboriginal subsistence,Humpback,6
+Greenland (Denmark),2018,aboriginal subsistence,Minke,118
+Greenland (Denmark),2019,aboriginal subsistence,Fin,8
+Greenland (Denmark),2019,aboriginal subsistence,Humpback,4
+Greenland (Denmark),2019,aboriginal subsistence,Minke,171
+Greenland (Denmark),2020,aboriginal subsistence,Fin,3
+Greenland (Denmark),2020,aboriginal subsistence,Humpback,4
+Greenland (Denmark),2020,aboriginal subsistence,Minke,182
+Greenland (Denmark),2021,aboriginal subsistence,Fin,2
+Greenland (Denmark),2021,aboriginal subsistence,Humpback,5
+Greenland (Denmark),2021,aboriginal subsistence,Minke,198
+Greenland (Denmark),2022,aboriginal subsistence,Fin,4
+Greenland (Denmark),2022,aboriginal subsistence,Humpback,1
+Greenland (Denmark),2022,aboriginal subsistence,Minke,166
+Greenland (Denmark),2022,aboriginal subsistence,Bowhead,1
+Greenland (Denmark),2023,aboriginal subsistence,Fin,2
+Greenland (Denmark),2023,aboriginal subsistence,Humpback,2
+Greenland (Denmark),2023,aboriginal subsistence,Minke,182
+Greenland (Denmark),2023,illegal,Humpback,1
+Greenland (Denmark),2023,illegal,Minke,1
+Greenland (Denmark),2024,aboriginal subsistence,Fin,2
+Greenland (Denmark),2024,aboriginal subsistence,Humpback,1
+Greenland (Denmark),2024,aboriginal subsistence,Minke,143
+Iceland,1986,special permit,Fin,76
+Iceland,1986,special permit,Sei,40
+Iceland,1987,special permit,Fin,80
+Iceland,1987,special permit,Sei,20
+Iceland,1988,special permit,Fin,68
+Iceland,1988,special permit,Sei,10
+Iceland,1989,special permit,Fin,68
+Iceland,2003,special permit,Minke,37
+Iceland,2004,special permit,Minke,25
+Iceland,2005,special permit,Minke,39
+Iceland,2006,commercial,Fin,7
+Iceland,2006,commercial,Minke,1
+Iceland,2006,special permit,Minke,60
+Iceland,2007,commercial,Minke,6
+Iceland,2007,special permit,Minke,39
+Iceland,2008,commercial,Minke,38
+Iceland,2009,commercial,Fin,125
+Iceland,2009,commercial,Minke,81
+Iceland,2010,commercial,Fin,148
+Iceland,2010,commercial,Minke,60
+Iceland,2011,commercial,Minke,58
+Iceland,2012,commercial,Minke,52
+Iceland,2013,commercial,Fin,134
+Iceland,2013,commercial,Minke,35
+Iceland,2014,commercial,Fin,137
+Iceland,2014,commercial,Minke,24
+Iceland,2015,commercial,Fin,155
+Iceland,2015,commercial,Minke,29
+Iceland,2016,commercial,Minke,46
+Iceland,2017,commercial,Minke,17
+Iceland,2018,commercial,Fin,146
+Iceland,2018,commercial,Minke,6
+Iceland,2021,commercial,Minke,1
+Iceland,2022,commercial,Fin,148
+Iceland,2023,commercial,Fin,24
+Indonesia,1986,unclassified,Sperm,9
+Indonesia,1987,unclassified,Sperm,7
+Indonesia,1988,unclassified,Sperm,7
+Indonesia,1989,unclassified,Sperm,4
+Indonesia,1990,unclassified,Sperm,12
+Indonesia,1991,unclassified,Sperm,14
+Indonesia,1992,unclassified,Sperm,7
+Indonesia,1993,unclassified,Sperm,10
+Indonesia,1994,unclassified,Sperm,27
+Indonesia,1995,unclassified,Sperm,38
+Indonesia,1996,unclassified,Sperm,18
+Indonesia,1997,unclassified,Sperm,22
+Indonesia,1998,unclassified,Sperm,31
+Indonesia,1999,unclassified,Sperm,6
+Indonesia,2000,unclassified,Sperm,10
+Indonesia,2001,unclassified,Sperm,35
+Indonesia,2002,unclassified,Sperm,28
+Indonesia,2003,unclassified,Sperm,18
+Indonesia,2004,unclassified,Sperm,14
+Indonesia,2005,unclassified,Sperm,5
+Indonesia,2006,unclassified,Sperm,4
+Indonesia,2007,unclassified,Sperm,43
+Indonesia,2008,unclassified,Sperm,34
+Indonesia,2009,unclassified,Sperm,5
+Indonesia,2009,unclassified,Humpback,1
+Indonesia,2010,unclassified,Sperm,22
+Indonesia,2011,unclassified,Sperm,14
+Indonesia,2012,unclassified,Sperm,3
+Indonesia,2013,unclassified,Sperm,18
+Indonesia,2014,unclassified,Sperm,31
+Indonesia,2015,unclassified,Sperm,7
+Indonesia,2016,unclassified,Sperm,12
+Indonesia,2017,unclassified,Sperm,27
+Indonesia,2018,unclassified,Sperm,15
+Indonesia,2019,unclassified,Sperm,18
+Indonesia,2020,unclassified,Sperm,18
+Indonesia,2021,unclassified,Sperm,18
+Japan,1986,commercial,Sperm,200
+Japan,1986,commercial,Bryde's,317
+Japan,1986,commercial,Minke,2252
+Japan,1987,commercial,Sperm,188
+Japan,1987,commercial,Bryde's,317
+Japan,1987,commercial,Minke,304
+Japan,1987,special permit,Minke,273
+Japan,1988,special permit,Minke,241
+Japan,1989,special permit,Minke,330
+Japan,1990,special permit,Minke,327
+Japan,1991,special permit,Minke,288
+Japan,1992,special permit,Minke,330
+Japan,1993,special permit,Minke,330
+Japan,1994,special permit,Minke,351
+Japan,1995,special permit,Minke,540
+Japan,1996,special permit,Minke,517
+Japan,1997,special permit,Minke,538
+Japan,1998,special permit,Bryde's,1
+Japan,1998,special permit,Minke,489
+Japan,1999,special permit,Minke,539
+Japan,2000,special permit,Sperm,5
+Japan,2000,special permit,Bryde's,43
+Japan,2000,special permit,Minke,484
+Japan,2001,special permit,Sperm,8
+Japan,2001,special permit,Sei,1
+Japan,2001,special permit,Bryde's,50
+Japan,2001,special permit,Minke,552
+Japan,2002,special permit,Sperm,5
+Japan,2002,special permit,Sei,40
+Japan,2002,special permit,Bryde's,50
+Japan,2002,special permit,Minke,593
+Japan,2003,special permit,Sperm,10
+Japan,2003,special permit,Sei,50
+Japan,2003,special permit,Bryde's,50
+Japan,2003,special permit,Minke,594
+Japan,2004,special permit,Sperm,3
+Japan,2004,special permit,Sei,100
+Japan,2004,special permit,Bryde's,51
+Japan,2004,special permit,Minke,601
+Japan,2005,special permit,Fin,10
+Japan,2005,special permit,Sperm,5
+Japan,2005,special permit,Sei,100
+Japan,2005,special permit,Bryde's,50
+Japan,2005,special permit,Minke,1078
+Japan,2006,special permit,Fin,3
+Japan,2006,special permit,Sperm,6
+Japan,2006,special permit,Sei,101
+Japan,2006,special permit,Bryde's,51
+Japan,2006,special permit,Minke,705
+Japan,2007,special permit,Sperm,3
+Japan,2007,special permit,Sei,100
+Japan,2007,special permit,Bryde's,50
+Japan,2007,special permit,Minke,759
+Japan,2008,special permit,Fin,1
+Japan,2008,special permit,Sperm,2
+Japan,2008,special permit,Sei,100
+Japan,2008,special permit,Bryde's,50
+Japan,2008,special permit,Minke,851
+Japan,2009,special permit,Fin,1
+Japan,2009,special permit,Sperm,1
+Japan,2009,special permit,Sei,101
+Japan,2009,special permit,Bryde's,50
+Japan,2009,special permit,Minke,672
+Japan,2010,special permit,Fin,2
+Japan,2010,special permit,Sperm,3
+Japan,2010,special permit,Sei,100
+Japan,2010,special permit,Bryde's,50
+Japan,2010,special permit,Minke,290
+Japan,2011,special permit,Fin,1
+Japan,2011,special permit,Sperm,1
+Japan,2011,special permit,Sei,96
+Japan,2011,special permit,Bryde's,50
+Japan,2011,special permit,Minke,392
+Japan,2012,special permit,Sperm,3
+Japan,2012,special permit,Sei,100
+Japan,2012,special permit,Bryde's,34
+Japan,2012,special permit,Minke,287
+Japan,2013,special permit,Sperm,1
+Japan,2013,special permit,Sei,100
+Japan,2013,special permit,Bryde's,28
+Japan,2013,special permit,Minke,346
+Japan,2014,special permit,Sei,90
+Japan,2014,special permit,Bryde's,25
+Japan,2014,special permit,Minke,81
+Japan,2015,special permit,Sei,90
+Japan,2015,special permit,Bryde's,25
+Japan,2015,special permit,Minke,405
+Japan,2016,special permit,Sei,90
+Japan,2016,special permit,Bryde's,26
+Japan,2016,special permit,Minke,372
+Japan,2017,special permit,Sei,134
+Japan,2017,special permit,Minke,462
+Japan,2018,special permit,Sei,135
+Japan,2018,special permit,Minke,505
+Japan,2019,commercial,Sei,25
+Japan,2019,commercial,Bryde's,187
+Japan,2019,commercial,Minke,44
+Japan,2019,special permit,Minke,79
+Japan,2020,commercial,Sei,25
+Japan,2020,commercial,Bryde's,187
+Japan,2020,commercial,Minke,95
+Japan,2021,commercial,Sei,25
+Japan,2021,commercial,Bryde's,187
+Japan,2021,commercial,Minke,91
+Japan,2022,commercial,Sei,25
+Japan,2022,commercial,Bryde's,187
+Japan,2022,commercial,Minke,58
+Japan,2023,commercial,Sei,24
+Japan,2023,commercial,Bryde's,187
+Japan,2023,commercial,Minke,83
+Japan,2024,commercial,Fin,30
+Japan,2024,commercial,Sei,26
+Japan,2024,commercial,Bryde's,179
+Japan,2024,commercial,Minke,87
+Norway,1986,commercial,Minke,379
+Norway,1987,commercial,Minke,373
+Norway,1988,special permit,Minke,29
+Norway,1989,special permit,Minke,17
+Norway,1990,special permit,Minke,5
+Norway,1991,illegal,Minke,1
+Norway,1992,special permit,Minke,95
+Norway,1993,commercial,Minke,157
+Norway,1993,special permit,Minke,69
+Norway,1994,commercial,Minke,206
+Norway,1994,special permit,Minke,74
+Norway,1995,commercial,Minke,218
+Norway,1996,commercial,Minke,388
+Norway,1997,commercial,Minke,503
+Norway,1998,commercial,Minke,625
+Norway,1999,commercial,Minke,591
+Norway,2000,commercial,Minke,487
+Norway,2001,commercial,Minke,552
+Norway,2002,commercial,Minke,634
+Norway,2003,commercial,Minke,647
+Norway,2004,commercial,Minke,544
+Norway,2005,commercial,Minke,639
+Norway,2006,commercial,Minke,545
+Norway,2007,commercial,Minke,597
+Norway,2008,commercial,Minke,536
+Norway,2009,commercial,Minke,484
+Norway,2010,commercial,Minke,468
+Norway,2011,commercial,Minke,533
+Norway,2012,commercial,Minke,464
+Norway,2013,commercial,Minke,594
+Norway,2014,commercial,Minke,736
+Norway,2015,commercial,Minke,660
+Norway,2016,commercial,Minke,591
+Norway,2017,commercial,Minke,432
+Norway,2018,commercial,Minke,454
+Norway,2019,commercial,Minke,429
+Norway,2020,commercial,Minke,503
+Norway,2021,commercial,Minke,577
+Norway,2022,commercial,Minke,581
+Norway,2023,commercial,Minke,507
+Norway,2024,commercial,Minke,415
+Portugal,1987,commercial,Sperm,3
+Russia,1994,aboriginal subsistence,Gray,44
+Russia,1995,aboriginal subsistence,Gray,90
+Russia,1996,aboriginal subsistence,Gray,43
+Russia,1997,aboriginal subsistence,Gray,79
+Russia,1998,aboriginal subsistence,Gray,125
+Russia,1998,aboriginal subsistence,Bowhead,1
+Russia,1999,aboriginal subsistence,Gray,123
+Russia,1999,aboriginal subsistence,Bowhead,1
+Russia,2000,aboriginal subsistence,Gray,115
+Russia,2000,aboriginal subsistence,Bowhead,1
+Russia,2001,aboriginal subsistence,Gray,112
+Russia,2001,aboriginal subsistence,Bowhead,1
+Russia,2002,aboriginal subsistence,Gray,131
+Russia,2002,aboriginal subsistence,Bowhead,3
+Russia,2003,aboriginal subsistence,Gray,128
+Russia,2003,aboriginal subsistence,Bowhead,3
+Russia,2004,aboriginal subsistence,Gray,111
+Russia,2004,aboriginal subsistence,Bowhead,1
+Russia,2005,aboriginal subsistence,Gray,124
+Russia,2005,aboriginal subsistence,Bowhead,2
+Russia,2006,aboriginal subsistence,Gray,134
+Russia,2006,aboriginal subsistence,Bowhead,3
+Russia,2007,aboriginal subsistence,Gray,131
+Russia,2008,aboriginal subsistence,Gray,130
+Russia,2008,aboriginal subsistence,Bowhead,2
+Russia,2009,aboriginal subsistence,Gray,116
+Russia,2010,aboriginal subsistence,Gray,118
+Russia,2010,aboriginal subsistence,Bowhead,2
+Russia,2011,aboriginal subsistence,Gray,130
+Russia,2012,aboriginal subsistence,Gray,143
+Russia,2013,aboriginal subsistence,Gray,127
+Russia,2013,aboriginal subsistence,Bowhead,1
+Russia,2014,aboriginal subsistence,Gray,124
+Russia,2015,aboriginal subsistence,Gray,125
+Russia,2016,aboriginal subsistence,Gray,120
+Russia,2016,aboriginal subsistence,Bowhead,2
+Russia,2017,aboriginal subsistence,Gray,119
+Russia,2017,aboriginal subsistence,Bowhead,1
+Russia,2018,aboriginal subsistence,Gray,107
+Russia,2019,aboriginal subsistence,Gray,137
+Russia,2019,aboriginal subsistence,Bowhead,1
+Russia,2020,aboriginal subsistence,Gray,136
+Russia,2021,aboriginal subsistence,Gray,127
+Russia,2022,aboriginal subsistence,Gray,124
+Russia,2023,aboriginal subsistence,Gray,130
+Russia,2023,aboriginal subsistence,Bowhead,1
+Russia,2024,aboriginal subsistence,Gray,132
+Saint Vincent and the Grenadines,1986,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,1987,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,1988,aboriginal subsistence,Humpback,1
+Saint Vincent and the Grenadines,1992,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,1993,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,1996,aboriginal subsistence,Humpback,1
+Saint Vincent and the Grenadines,1998,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,1999,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,2000,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,2000,aboriginal subsistence,Bryde's,1
+Saint Vincent and the Grenadines,2001,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,2002,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,2003,aboriginal subsistence,Humpback,1
+Saint Vincent and the Grenadines,2005,aboriginal subsistence,Humpback,1
+Saint Vincent and the Grenadines,2005,aboriginal subsistence,Bryde's,1
+Saint Vincent and the Grenadines,2006,aboriginal subsistence,Humpback,1
+Saint Vincent and the Grenadines,2007,aboriginal subsistence,Humpback,1
+Saint Vincent and the Grenadines,2008,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,2009,aboriginal subsistence,Humpback,1
+Saint Vincent and the Grenadines,2010,aboriginal subsistence,Humpback,3
+Saint Vincent and the Grenadines,2011,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,2012,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,2013,aboriginal subsistence,Humpback,4
+Saint Vincent and the Grenadines,2014,aboriginal subsistence,Humpback,2
+Saint Vincent and the Grenadines,2015,aboriginal subsistence,Humpback,1
+Saint Vincent and the Grenadines,2017,aboriginal subsistence,Humpback,1
+Saint Vincent and the Grenadines,2019,aboriginal subsistence,Humpback,3
+Saint Vincent and the Grenadines,2021,aboriginal subsistence,Humpback,1
+Saint Vincent and the Grenadines,2022,aboriginal subsistence,Humpback,1
+Saint Vincent and the Grenadines,2023,aboriginal subsistence,Humpback,1
+Saint Vincent and the Grenadines,2024,aboriginal subsistence,Humpback,1
+South Korea,1986,special permit,Minke,69
+South Korea,2000,illegal,Minke,2
+South Korea,2001,illegal,Minke,1
+South Korea,2002,illegal,Minke,1
+South Korea,2003,illegal,Minke,5
+South Korea,2004,illegal,Minke,8
+South Korea,2005,illegal,Minke,3
+South Korea,2006,illegal,Minke,2
+South Korea,2007,illegal,Minke,22
+South Korea,2008,illegal,Minke,6
+South Korea,2009,illegal,Minke,16
+South Korea,2010,illegal,Bryde's,1
+South Korea,2010,illegal,Minke,11
+South Korea,2011,illegal,Minke,21
+South Korea,2012,illegal,Minke,4
+South Korea,2013,illegal,Minke,12
+South Korea,2014,illegal,Minke,11
+South Korea,2015,illegal,Fin,1
+South Korea,2015,illegal,Minke,14
+South Korea,2015,illegal,Unspecified,1
+South Korea,2017,illegal,Minke,2
+South Korea,2018,illegal,Minke,2
+South Korea,2019,illegal,Minke,6
+South Korea,2020,illegal,Minke,2
+South Korea,2021,illegal,Minke,12
+South Korea,2022,illegal,Minke,5
+South Korea,2023,illegal,Minke,17
+South Korea,2024,illegal,Minke,1
+USSR,1986,commercial,Minke,3028
+USSR,1986,aboriginal subsistence,Gray,169
+USSR,1987,aboriginal subsistence,Gray,158
+USSR,1988,aboriginal subsistence,Gray,150
+USSR,1989,aboriginal subsistence,Gray,179
+USSR,1990,aboriginal subsistence,Gray,162
+USSR,1991,aboriginal subsistence,Gray,169
+United States,1986,aboriginal subsistence,Gray,2
+United States,1986,aboriginal subsistence,Bowhead,28
+United States,1987,aboriginal subsistence,Gray,1
+United States,1987,aboriginal subsistence,Bowhead,31
+United States,1988,aboriginal subsistence,Gray,1
+United States,1988,aboriginal subsistence,Bowhead,29
+United States,1989,aboriginal subsistence,Minke,2
+United States,1989,aboriginal subsistence,Gray,1
+United States,1989,aboriginal subsistence,Bowhead,26
+United States,1990,aboriginal subsistence,Bowhead,44
+United States,1991,aboriginal subsistence,Bowhead,47
+United States,1992,aboriginal subsistence,Bowhead,50
+United States,1993,aboriginal subsistence,Bowhead,52
+United States,1994,aboriginal subsistence,Bowhead,46
+United States,1995,aboriginal subsistence,Gray,2
+United States,1995,aboriginal subsistence,Bowhead,57
+United States,1996,aboriginal subsistence,Bowhead,43
+United States,1997,aboriginal subsistence,Bowhead,66
+United States,1998,aboriginal subsistence,Bowhead,54
+United States,1999,aboriginal subsistence,Gray,1
+United States,1999,aboriginal subsistence,Bowhead,47
+United States,2000,aboriginal subsistence,Bowhead,47
+United States,2001,aboriginal subsistence,Bowhead,75
+United States,2002,aboriginal subsistence,Bowhead,50
+United States,2003,aboriginal subsistence,Bowhead,41
+United States,2004,aboriginal subsistence,Bowhead,44
+United States,2005,aboriginal subsistence,Bowhead,68
+United States,2006,aboriginal subsistence,Bowhead,39
+United States,2007,aboriginal subsistence,Gray,1
+United States,2007,aboriginal subsistence,Bowhead,63
+United States,2008,aboriginal subsistence,Bowhead,50
+United States,2009,aboriginal subsistence,Bowhead,38
+United States,2010,aboriginal subsistence,Bowhead,71
+United States,2011,aboriginal subsistence,Bowhead,51
+United States,2012,aboriginal subsistence,Bowhead,69
+United States,2013,aboriginal subsistence,Bowhead,57
+United States,2014,aboriginal subsistence,Bowhead,53
+United States,2015,aboriginal subsistence,Bowhead,49
+United States,2016,aboriginal subsistence,Humpback,1
+United States,2016,aboriginal subsistence,Minke,2
+United States,2016,aboriginal subsistence,Bowhead,59
+United States,2017,aboriginal subsistence,Gray,1
+United States,2017,aboriginal subsistence,Bowhead,57
+United States,2018,aboriginal subsistence,Gray,1
+United States,2018,aboriginal subsistence,Bowhead,68
+United States,2019,aboriginal subsistence,Bowhead,36
+United States,2020,aboriginal subsistence,Bowhead,69
+United States,2021,aboriginal subsistence,Bowhead,70
+United States,2022,aboriginal subsistence,Bowhead,68
+United States,2023,aboriginal subsistence,Bowhead,55
+United States,2024,aboriginal subsistence,Bowhead,64
+United States,2024,illegal,Bowhead,2

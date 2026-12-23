@@ -1,0 +1,28 @@
+{
+  "retrieved": "2026-12-23",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "iwc-catches.csv",
+      "url": "https://catalog.ourworldindata.org/garden/iwc/2026-05-29/whaling_total_catches/whaling_total_catches_type.feather",
+      "bytes": 11882,
+      "sha256": "2fc719ff4fb7708c3978f5832c50e8d154b92e7fbb5527b96a886b3eafd74946",
+      "note": "bytes and sha256 are of OWID's feather file, saved here as CSV",
+      "rows": 361
+    },
+    {
+      "name": "whale-catch.csv",
+      "url": "https://ourworldindata.org/grapher/whale-catch.csv",
+      "bytes": 23064,
+      "sha256": "d79d4d3813fd581cfb53db2f00b86d605a85f22036715cf23a9e0ea7a8f466d9"
+    },
+    {
+      "name": "rocha-2014-tables.csv",
+      "url": "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/MFR/mfr764/mfr7643.pdf",
+      "bytes": 193921,
+      "sha256": "f1dc047bdaea9765544ee0f2cbc393f50220e37524138532fef4ea9f88d0e8cb",
+      "retrieved": "2026-12-23",
+      "note": "bytes and sha256 are of the PDF, which is not kept; the CSV holds its Tables 4 and 5"
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+country,year,type,blue_whales_caught,pygmy_blue_whales_caught,fin_whales_caught,sperm_whales_caught,humpback_whales_caught,sei_whales_caught,brydes_whales_caught,common_minke_whales_caught,antarctic_minke_whales_caught,gray_whales_caught,bowhead_whales_caught,right_whales_caught,unspecified_large_whales_caught,total_whales_caught
+Canada,1991,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+Canada,1994,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+Canada,1996,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,2,0,0,2
+Canada,1998,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+Canada,2000,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+Canada,2002,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+Canada,2005,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+Canada,2008,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,4,0,0,4
+Canada,2009,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,4,0,0,4
+Canada,2010,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,4,0,0,4
+Canada,2011,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,3,0,0,3
+Canada,2012,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,3,0,0,3
+Canada,2013,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,3,0,0,3
+Canada,2014,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,2,0,0,2
+Canada,2015,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,2,0,0,2
+Canada,2016,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,2,0,0,2
+Canada,2017,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+Canada,2018,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,3,0,0,3
+Canada,2019,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,4,0,0,4
+Canada,2020,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+Canada,2021,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,2,0,0,2
+Canada,2022,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,3,0,0,3
+Canada,2023,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,3,0,0,3
+Canada,2024,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,2,0,0,2
+Denmark,1986,Aboriginal subsistence catches,0,0,9,0,0,0,0,147,0,0,0,0,0,156
+Denmark,1987,Aboriginal subsistence catches,0,0,9,0,0,0,0,90,0,0,0,0,0,99
+Denmark,1988,Aboriginal subsistence catches,0,0,9,0,1,4,0,119,0,0,0,0,0,133
+Denmark,1989,Aboriginal subsistence catches,0,0,14,0,2,2,0,73,0,0,0,0,0,91
+Denmark,1990,Aboriginal subsistence catches,0,0,20,0,1,0,0,92,0,0,0,0,0,113
+Denmark,1991,Aboriginal subsistence catches,0,0,18,0,1,0,0,106,0,0,0,0,0,125
+Denmark,1992,Aboriginal subsistence catches,0,0,22,0,1,0,0,118,0,0,0,0,0,141
+Denmark,1993,Aboriginal subsistence catches,0,0,14,0,0,0,0,116,0,0,0,0,0,130
+Denmark,1994,Aboriginal subsistence catches,0,0,22,0,0,0,0,109,0,0,0,0,0,131
+Denmark,1995,Aboriginal subsistence catches,0,0,12,0,0,0,0,162,0,0,0,0,0,174
+Denmark,1996,Aboriginal subsistence catches,0,0,19,0,1,0,0,179,0,0,0,0,0,199
+Denmark,1997,Aboriginal subsistence catches,0,0,13,0,0,0,0,162,0,0,0,0,0,175
+Denmark,1998,Aboriginal subsistence catches,0,0,11,0,0,0,0,176,0,0,0,0,0,187
+Denmark,1999,Aboriginal subsistence catches,0,0,9,0,2,0,0,187,0,0,0,0,0,198
+Denmark,2000,Aboriginal subsistence catches,0,0,7,0,0,0,0,155,0,0,0,0,0,162
+Denmark,2001,Aboriginal subsistence catches,0,0,8,0,2,0,0,156,0,0,0,0,0,166
+Denmark,2002,Aboriginal subsistence catches,0,0,13,0,2,0,0,149,0,0,0,0,0,164
+Denmark,2003,Aboriginal subsistence catches,0,0,9,0,1,0,0,199,0,0,0,0,0,209
+Denmark,2004,Aboriginal subsistence catches,0,0,13,0,1,0,0,190,0,0,0,0,0,204
+Denmark,2005,Aboriginal subsistence catches,0,0,13,0,0,0,0,180,0,0,0,0,0,193
+Denmark,2006,Aboriginal subsistence catches,0,0,11,0,1,1,0,184,0,0,0,0,0,197
+Denmark,2007,Aboriginal subsistence catches,0,0,12,0,0,0,0,169,0,0,0,0,0,181
+Denmark,2008,Aboriginal subsistence catches,0,0,14,0,0,0,0,154,0,0,0,0,0,168
+Denmark,2009,Aboriginal subsistence catches,0,0,10,0,0,0,0,168,0,0,3,0,0,181
+Denmark,2010,Aboriginal subsistence catches,0,0,6,0,9,0,0,196,0,0,3,0,0,214
+Denmark,2011,Aboriginal subsistence catches,0,0,5,0,8,0,0,189,0,0,1,0,0,203
+Denmark,2012,Aboriginal subsistence catches,0,0,5,0,10,0,0,152,0,0,0,0,0,167
+Denmark,2013,Aboriginal subsistence catches,0,0,9,0,8,0,0,181,0,0,0,0,0,198
+Denmark,2014,Aboriginal subsistence catches,0,0,12,0,7,0,0,157,0,0,0,0,0,176
+Denmark,2015,Aboriginal subsistence catches,0,0,12,0,6,0,0,139,0,0,1,0,0,158
+Denmark,2016,Aboriginal subsistence catches,0,0,9,0,5,0,0,163,0,0,0,0,0,177
+Denmark,2017,Aboriginal subsistence catches,0,0,8,0,2,0,0,143,0,0,0,0,0,153
+Denmark,2018,Aboriginal subsistence catches,0,0,7,0,6,0,0,118,0,0,0,0,0,131
+Denmark,2019,Aboriginal subsistence catches,0,0,8,0,4,0,0,171,0,0,0,0,0,183
+Denmark,2020,Aboriginal subsistence catches,0,0,3,0,4,0,0,182,0,0,0,0,0,189
+Denmark,2021,Aboriginal subsistence catches,0,0,2,0,5,0,0,198,0,0,0,0,0,205
+Denmark,2022,Aboriginal subsistence catches,0,0,4,0,1,0,0,166,0,0,1,0,0,172
+Denmark,2023,Aboriginal subsistence catches,0,0,2,0,2,0,0,182,0,0,0,0,0,186
+Denmark,2023,Illegal catches,0,0,0,0,1,0,0,1,0,0,0,0,0,2
+Denmark,2024,Aboriginal subsistence catches,0,0,2,0,1,0,0,143,0,0,0,0,0,146
+Iceland,1986,Special permit catches,0,0,76,0,0,40,0,0,0,0,0,0,0,116
+Iceland,1987,Special permit catches,0,0,80,0,0,20,0,0,0,0,0,0,0,100
+Iceland,1988,Special permit catches,0,0,68,0,0,10,0,0,0,0,0,0,0,78
+Iceland,1989,Special permit catches,0,0,68,0,0,0,0,0,0,0,0,0,0,68
+Iceland,2003,Special permit catches,0,0,0,0,0,0,0,37,0,0,0,0,0,37
+Iceland,2004,Special permit catches,0,0,0,0,0,0,0,25,0,0,0,0,0,25
+Iceland,2005,Special permit catches,0,0,0,0,0,0,0,39,0,0,0,0,0,39
+Iceland,2006,Commercial under reservation,0,0,7,0,0,0,0,1,0,0,0,0,0,8
+Iceland,2006,Special permit catches,0,0,0,0,0,0,0,60,0,0,0,0,0,60
+Iceland,2007,Commercial under reservation,0,0,0,0,0,0,0,6,0,0,0,0,0,6
+Iceland,2007,Special permit catches,0,0,0,0,0,0,0,39,0,0,0,0,0,39
+Iceland,2008,Commercial under reservation,0,0,0,0,0,0,0,38,0,0,0,0,0,38
+Iceland,2009,Commercial under reservation,0,0,125,0,0,0,0,81,0,0,0,0,0,206
+Iceland,2010,Commercial under reservation,0,0,148,0,0,0,0,60,0,0,0,0,0,208
+Iceland,2011,Commercial under reservation,0,0,0,0,0,0,0,58,0,0,0,0,0,58
+Iceland,2012,Commercial under reservation,0,0,0,0,0,0,0,52,0,0,0,0,0,52
+Iceland,2013,Commercial under reservation,0,0,134,0,0,0,0,35,0,0,0,0,0,169
+Iceland,2014,Commercial under reservation,0,0,137,0,0,0,0,24,0,0,0,0,0,161
+Iceland,2015,Commercial under reservation,0,0,155,0,0,0,0,29,0,0,0,0,0,184
+Iceland,2016,Commercial under reservation,0,0,0,0,0,0,0,46,0,0,0,0,0,46
+Iceland,2016,No catch,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Iceland,2017,Commercial under reservation,0,0,0,0,0,0,0,17,0,0,0,0,0,17
+Iceland,2018,Commercial under reservation,0,0,146,0,0,0,0,6,0,0,0,0,0,152
+Iceland,2019,No catch,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Iceland,2021,Commercial under reservation,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+Iceland,2022,Commercial under reservation,0,0,148,0,0,0,0,0,0,0,0,0,0,148
+Iceland,2023,Commercial under reservation,0,0,24,0,0,0,0,0,0,0,0,0,0,24
+Indonesia,1986,U,0,0,0,9,0,0,0,0,0,0,0,0,0,9
+Indonesia,1987,U,0,0,0,7,0,0,0,0,0,0,0,0,0,7
+Indonesia,1988,U,0,0,0,7,0,0,0,0,0,0,0,0,0,7
+Indonesia,1989,U,0,0,0,4,0,0,0,0,0,0,0,0,0,4
+Indonesia,1990,U,0,0,0,12,0,0,0,0,0,0,0,0,0,12
+Indonesia,1991,U,0,0,0,14,0,0,0,0,0,0,0,0,0,14
+Indonesia,1992,U,0,0,0,7,0,0,0,0,0,0,0,0,0,7
+Indonesia,1993,U,0,0,0,10,0,0,0,0,0,0,0,0,0,10
+Indonesia,1994,U,0,0,0,27,0,0,0,0,0,0,0,0,0,27
+Indonesia,1995,U,0,0,0,38,0,0,0,0,0,0,0,0,0,38
+Indonesia,1996,U,0,0,0,18,0,0,0,0,0,0,0,0,0,18
+Indonesia,1997,U,0,0,0,22,0,0,0,0,0,0,0,0,0,22
+Indonesia,1998,U,0,0,0,31,0,0,0,0,0,0,0,0,0,31
+Indonesia,1999,U,0,0,0,6,0,0,0,0,0,0,0,0,0,6
+Indonesia,2000,U,0,0,0,10,0,0,0,0,0,0,0,0,0,10
+Indonesia,2001,U,0,0,0,35,0,0,0,0,0,0,0,0,0,35
+Indonesia,2002,U,0,0,0,28,0,0,0,0,0,0,0,0,0,28
+Indonesia,2003,U,0,0,0,18,0,0,0,0,0,0,0,0,0,18
+Indonesia,2004,U,0,0,0,14,0,0,0,0,0,0,0,0,0,14
+Indonesia,2005,U,0,0,0,5,0,0,0,0,0,0,0,0,0,5
+Indonesia,2006,U,0,0,0,4,0,0,0,0,0,0,0,0,0,4
+Indonesia,2007,U,0,0,0,43,0,0,0,0,0,0,0,0,0,43
+Indonesia,2008,U,0,0,0,34,0,0,0,0,0,0,0,0,0,34
+Indonesia,2009,U,0,0,0,5,1,0,0,0,0,0,0,0,0,6
+Indonesia,2010,U,0,0,0,22,0,0,0,0,0,0,0,0,0,22
+Indonesia,2011,U,0,0,0,14,0,0,0,0,0,0,0,0,0,14
+Indonesia,2012,U,0,0,0,3,0,0,0,0,0,0,0,0,0,3
+Indonesia,2013,U,0,0,0,18,0,0,0,0,0,0,0,0,0,18
+Indonesia,2014,U,0,0,0,31,0,0,0,0,0,0,0,0,0,31
+Indonesia,2015,U,0,0,0,7,0,0,0,0,0,0,0,0,0,7
+Indonesia,2016,U,0,0,0,12,0,0,0,0,0,0,0,0,0,12
+Indonesia,2017,U,0,0,0,27,0,0,0,0,0,0,0,0,0,27
+Indonesia,2018,U,0,0,0,15,0,0,0,0,0,0,0,0,0,15
+Indonesia,2019,U,0,0,0,18,0,0,0,0,0,0,0,0,0,18
+Indonesia,2020,U,0,0,0,18,0,0,0,0,0,0,0,0,0,18
+Indonesia,2021,U,0,0,0,18,0,0,0,0,0,0,0,0,0,18
+Japan,1985,Commercial under objection,0,0,0,0,0,0,0,0,1941,0,0,0,0,1941
+Japan,1986,Commercial catches,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Japan,1986,Commercial under objection,0,0,0,200,0,0,317,311,1941,0,0,0,0,2769
+Japan,1987,Commercial catches,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Japan,1987,Commercial under objection,0,0,0,188,0,0,317,304,0,0,0,0,0,809
+Japan,1987,Special permit catches,0,0,0,0,0,0,0,1,272,0,0,0,0,273
+Japan,1988,Special permit catches,0,0,0,0,0,0,0,5,236,0,0,0,0,241
+Japan,1989,Special permit catches,0,0,0,0,0,0,0,3,327,0,0,0,0,330
+Japan,1990,Special permit catches,0,0,0,0,0,0,0,4,323,0,0,0,0,327
+Japan,1991,Special permit catches,0,0,0,0,0,0,0,0,288,0,0,0,0,288
+Japan,1992,Special permit catches,0,0,0,0,0,0,0,3,327,0,0,0,0,330
+Japan,1993,Special permit catches,0,0,0,0,0,0,0,0,330,0,0,0,0,330
+Japan,1994,Special permit catches,0,0,0,0,0,0,0,21,330,0,0,0,0,351
+Japan,1995,Special permit catches,0,0,0,0,0,0,0,100,440,0,0,0,0,540
+Japan,1996,Special permit catches,0,0,0,0,0,0,0,77,440,0,0,0,0,517
+Japan,1997,Special permit catches,0,0,0,0,0,0,0,100,438,0,0,0,0,538
+Japan,1998,Special permit catches,0,0,0,0,0,0,1,100,389,0,0,0,0,490
+Japan,1999,Special permit catches,0,0,0,0,0,0,0,100,439,0,0,0,0,539
+Japan,2000,Special permit catches,0,0,0,5,0,0,43,40,444,0,0,0,0,532
+Japan,2001,Special permit catches,0,0,0,8,0,1,50,100,452,0,0,0,0,611
+Japan,2002,Special permit catches,0,0,0,5,0,40,50,152,441,0,0,0,0,688
+Japan,2003,Special permit catches,0,0,0,10,0,50,50,151,443,0,0,0,0,704
+Japan,2004,Special permit catches,0,0,0,3,0,100,51,160,441,0,0,0,0,755
+Japan,2005,S*,0,0,10,0,0,0,0,0,856,0,0,0,0,866
+Japan,2005,Special permit catches,0,0,0,5,0,100,50,222,0,0,0,0,0,377
+Japan,2006,S*,0,0,3,0,0,0,0,0,508,0,0,0,0,511
+Japan,2006,Special permit catches,0,0,0,6,0,101,51,197,0,0,0,0,0,355
+Japan,2007,S*,0,0,0,0,0,0,0,0,551,0,0,0,0,551
+Japan,2007,Special permit catches,0,0,0,3,0,100,50,208,0,0,0,0,0,361
+Japan,2008,S*,0,0,1,0,0,0,0,0,680,0,0,0,0,681
+Japan,2008,Special permit catches,0,0,0,2,0,100,50,171,0,0,0,0,0,323
+Japan,2009,S*,0,0,1,0,0,0,0,0,507,0,0,0,0,508
+Japan,2009,Special permit catches,0,0,0,1,0,101,50,165,0,0,0,0,0,317
+Japan,2010,S*,0,0,2,0,0,0,0,0,171,0,0,0,0,173
+Japan,2010,Special permit catches,0,0,0,3,0,100,50,119,0,0,0,0,0,272
+Japan,2011,S*,0,0,1,0,0,0,0,0,266,0,0,0,0,267
+Japan,2011,Special permit catches,0,0,0,1,0,96,50,126,0,0,0,0,0,273
+Japan,2012,S*,0,0,0,0,0,0,0,0,103,0,0,0,0,103
+Japan,2012,Special permit catches,0,0,0,3,0,100,34,184,0,0,0,0,0,321
+Japan,2013,S*,0,0,0,0,0,0,0,0,251,0,0,0,0,251
+Japan,2013,Special permit catches,0,0,0,1,0,100,28,95,0,0,0,0,0,224
+Japan,2014,Special permit catches,0,0,0,0,0,90,25,81,0,0,0,0,0,196
+Japan,2015,Special permit catches,0,0,0,0,0,90,25,70,335,0,0,0,0,520
+Japan,2016,Special permit catches,0,0,0,0,0,90,26,37,335,0,0,0,0,488
+Japan,2017,Special permit catches,0,0,0,0,0,134,0,129,333,0,0,0,0,596
+Japan,2018,Special permit catches,0,0,0,0,0,135,0,171,334,0,0,0,0,640
+Japan,2019,Commercial catches,0,0,0,0,0,25,187,44,0,0,0,0,0,256
+Japan,2019,Special permit catches,0,0,0,0,0,0,0,79,0,0,0,0,0,79
+Japan,2020,Commercial catches,0,0,0,0,0,25,187,95,0,0,0,0,0,307
+Japan,2021,Commercial catches,0,0,0,0,0,25,187,91,0,0,0,0,0,303
+Japan,2022,Commercial catches,0,0,0,0,0,25,187,58,0,0,0,0,0,270
+Japan,2023,Commercial catches,0,0,0,0,0,24,187,83,0,0,0,0,0,294
+Japan,2024,Commercial catches,0,0,30,0,0,26,179,87,0,0,0,0,0,322
+Norway,1986,Commercial under objection,0,0,0,0,0,0,0,379,0,0,0,0,0,379
+Norway,1987,Commercial under objection,0,0,0,0,0,0,0,373,0,0,0,0,0,373
+Norway,1988,Special permit catches,0,0,0,0,0,0,0,29,0,0,0,0,0,29
+Norway,1989,Special permit catches,0,0,0,0,0,0,0,17,0,0,0,0,0,17
+Norway,1990,Special permit catches,0,0,0,0,0,0,0,5,0,0,0,0,0,5
+Norway,1991,Illegal catches,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+Norway,1992,Special permit catches,0,0,0,0,0,0,0,95,0,0,0,0,0,95
+Norway,1993,Commercial under objection,0,0,0,0,0,0,0,157,0,0,0,0,0,157
+Norway,1993,Special permit catches,0,0,0,0,0,0,0,69,0,0,0,0,0,69
+Norway,1994,Commercial under objection,0,0,0,0,0,0,0,206,0,0,0,0,0,206
+Norway,1994,Special permit catches,0,0,0,0,0,0,0,74,0,0,0,0,0,74
+Norway,1995,Commercial under objection,0,0,0,0,0,0,0,218,0,0,0,0,0,218
+Norway,1996,Commercial under objection,0,0,0,0,0,0,0,387,1,0,0,0,0,388
+Norway,1997,Commercial under objection,0,0,0,0,0,0,0,503,0,0,0,0,0,503
+Norway,1998,Commercial under objection,0,0,0,0,0,0,0,625,0,0,0,0,0,625
+Norway,1999,Commercial under objection,0,0,0,0,0,0,0,591,0,0,0,0,0,591
+Norway,2000,Commercial under objection,0,0,0,0,0,0,0,487,0,0,0,0,0,487
+Norway,2001,Commercial under objection,0,0,0,0,0,0,0,552,0,0,0,0,0,552
+Norway,2002,Commercial under objection,0,0,0,0,0,0,0,634,0,0,0,0,0,634
+Norway,2003,Commercial under objection,0,0,0,0,0,0,0,647,0,0,0,0,0,647
+Norway,2004,Commercial under objection,0,0,0,0,0,0,0,544,0,0,0,0,0,544
+Norway,2005,Commercial under objection,0,0,0,0,0,0,0,639,0,0,0,0,0,639
+Norway,2006,Commercial under objection,0,0,0,0,0,0,0,545,0,0,0,0,0,545
+Norway,2007,Commercial under objection,0,0,0,0,0,0,0,597,0,0,0,0,0,597
+Norway,2008,Commercial under objection,0,0,0,0,0,0,0,536,0,0,0,0,0,536
+Norway,2009,Commercial under objection,0,0,0,0,0,0,0,484,0,0,0,0,0,484
+Norway,2010,Commercial under objection,0,0,0,0,0,0,0,468,0,0,0,0,0,468
+Norway,2011,Commercial under objection,0,0,0,0,0,0,0,533,0,0,0,0,0,533
+Norway,2012,Commercial under objection,0,0,0,0,0,0,0,464,0,0,0,0,0,464
+Norway,2013,Commercial under objection,0,0,0,0,0,0,0,594,0,0,0,0,0,594
+Norway,2014,Commercial under objection,0,0,0,0,0,0,0,736,0,0,0,0,0,736
+Norway,2015,Commercial under objection,0,0,0,0,0,0,0,660,0,0,0,0,0,660
+Norway,2016,Commercial under objection,0,0,0,0,0,0,0,591,0,0,0,0,0,591
+Norway,2017,Commercial under objection,0,0,0,0,0,0,0,432,0,0,0,0,0,432
+Norway,2018,Commercial under objection,0,0,0,0,0,0,0,454,0,0,0,0,0,454
+Norway,2019,Commercial under objection,0,0,0,0,0,0,0,429,0,0,0,0,0,429
+Norway,2020,Commercial under objection,0,0,0,0,0,0,0,503,0,0,0,0,0,503
+Norway,2021,Commercial under objection,0,0,0,0,0,0,0,577,0,0,0,0,0,577
+Norway,2022,Commercial under objection,0,0,0,0,0,0,0,581,0,0,0,0,0,581
+Norway,2023,Commercial under objection,0,0,0,0,0,0,0,507,0,0,0,0,0,507
+Norway,2024,Commercial under objection,0,0,0,0,0,0,0,415,0,0,0,0,0,415
+Portugal,1987,Commercial catches,0,0,0,3,0,0,0,0,0,0,0,0,0,3
+Russia,1992,No catch,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Russia,1994,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,44,0,0,0,44
+Russia,1995,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,90,0,0,0,90
+Russia,1996,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,43,0,0,0,43
+Russia,1997,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,79,0,0,0,79
+Russia,1998,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,125,1,0,0,126
+Russia,1999,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,123,1,0,0,124
+Russia,2000,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,115,1,0,0,116
+Russia,2001,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,112,1,0,0,113
+Russia,2002,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,131,3,0,0,134
+Russia,2003,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,128,3,0,0,131
+Russia,2004,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,111,1,0,0,112
+Russia,2005,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,124,2,0,0,126
+Russia,2006,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,134,3,0,0,137
+Russia,2007,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,131,0,0,0,131
+Russia,2008,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,130,2,0,0,132
+Russia,2009,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,116,0,0,0,116
+Russia,2010,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,118,2,0,0,120
+Russia,2011,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,130,0,0,0,130
+Russia,2012,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,143,0,0,0,143
+Russia,2013,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,127,1,0,0,128
+Russia,2014,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,124,0,0,0,124
+Russia,2015,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,125,0,0,0,125
+Russia,2016,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,120,2,0,0,122
+Russia,2017,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,119,1,0,0,120
+Russia,2018,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,107,0,0,0,107
+Russia,2019,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,137,1,0,0,138
+Russia,2020,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,136,0,0,0,136
+Russia,2021,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,127,0,0,0,127
+Russia,2022,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,124,0,0,0,124
+Russia,2023,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,130,1,0,0,131
+Russia,2024,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,132,0,0,0,132
+Saint Vincent and the Grenadines,1986,Aboriginal subsistence catches,0,0,0,0,2,0,0,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,1987,Aboriginal subsistence catches,0,0,0,0,2,0,0,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,1988,Aboriginal subsistence catches,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+Saint Vincent and the Grenadines,1992,Aboriginal subsistence catches,0,0,0,0,2,0,0,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,1993,Aboriginal subsistence catches,0,0,0,0,2,0,0,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,1996,Aboriginal subsistence catches,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+Saint Vincent and the Grenadines,1998,Aboriginal subsistence catches,0,0,0,0,2,0,0,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,1999,Aboriginal subsistence catches,0,0,0,0,2,0,0,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,2000,Aboriginal subsistence catches,0,0,0,0,2,0,1,0,0,0,0,0,0,3
+Saint Vincent and the Grenadines,2001,Aboriginal subsistence catches,0,0,0,0,2,0,0,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,2002,Aboriginal subsistence catches,0,0,0,0,2,0,0,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,2003,Aboriginal subsistence catches,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+Saint Vincent and the Grenadines,2004,No catch,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Saint Vincent and the Grenadines,2005,Aboriginal subsistence catches,0,0,0,0,1,0,1,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,2006,Aboriginal subsistence catches,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+Saint Vincent and the Grenadines,2007,Aboriginal subsistence catches,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+Saint Vincent and the Grenadines,2008,Aboriginal subsistence catches,0,0,0,0,2,0,0,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,2009,Aboriginal subsistence catches,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+Saint Vincent and the Grenadines,2010,Aboriginal subsistence catches,0,0,0,0,3,0,0,0,0,0,0,0,0,3
+Saint Vincent and the Grenadines,2011,Aboriginal subsistence catches,0,0,0,0,2,0,0,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,2012,Aboriginal subsistence catches,0,0,0,0,2,0,0,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,2013,Aboriginal subsistence catches,0,0,0,0,4,0,0,0,0,0,0,0,0,4
+Saint Vincent and the Grenadines,2014,Aboriginal subsistence catches,0,0,0,0,2,0,0,0,0,0,0,0,0,2
+Saint Vincent and the Grenadines,2015,Aboriginal subsistence catches,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+Saint Vincent and the Grenadines,2016,No catch,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Saint Vincent and the Grenadines,2017,Aboriginal subsistence catches,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+Saint Vincent and the Grenadines,2018,No catch,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Saint Vincent and the Grenadines,2019,Aboriginal subsistence catches,0,0,0,0,3,0,0,0,0,0,0,0,0,3
+Saint Vincent and the Grenadines,2020,No catch,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Saint Vincent and the Grenadines,2021,Aboriginal subsistence catches,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+Saint Vincent and the Grenadines,2022,Aboriginal subsistence catches,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+Saint Vincent and the Grenadines,2023,Aboriginal subsistence catches,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+Saint Vincent and the Grenadines,2024,Aboriginal subsistence catches,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+South Korea,1986,Special permit catches,0,0,0,0,0,0,0,69,0,0,0,0,0,69
+South Korea,2000,Illegal catches,0,0,0,0,0,0,0,2,0,0,0,0,0,2
+South Korea,2001,Illegal catches,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+South Korea,2002,Illegal catches,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+South Korea,2003,Illegal catches,0,0,0,0,0,0,0,5,0,0,0,0,0,5
+South Korea,2004,Illegal catches,0,0,0,0,0,0,0,8,0,0,0,0,0,8
+South Korea,2005,Illegal catches,0,0,0,0,0,0,0,3,0,0,0,0,0,3
+South Korea,2006,Illegal catches,0,0,0,0,0,0,0,2,0,0,0,0,0,2
+South Korea,2007,Illegal catches,0,0,0,0,0,0,0,22,0,0,0,0,0,22
+South Korea,2008,Illegal catches,0,0,0,0,0,0,0,6,0,0,0,0,0,6
+South Korea,2009,Illegal catches,0,0,0,0,0,0,0,16,0,0,0,0,0,16
+South Korea,2010,Illegal catches,0,0,0,0,0,0,1,11,0,0,0,0,0,12
+South Korea,2011,Illegal catches,0,0,0,0,0,0,0,21,0,0,0,0,0,21
+South Korea,2012,Illegal catches,0,0,0,0,0,0,0,4,0,0,0,0,0,4
+South Korea,2013,Illegal catches,0,0,0,0,0,0,0,12,0,0,0,0,0,12
+South Korea,2014,Illegal catches,0,0,0,0,0,0,0,11,0,0,0,0,0,11
+South Korea,2015,Illegal catches,0,0,1,0,0,0,0,14,0,0,0,0,1,16
+South Korea,2016,No catch,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+South Korea,2017,Illegal catches,0,0,0,0,0,0,0,2,0,0,0,0,0,2
+South Korea,2018,Illegal catches,0,0,0,0,0,0,0,2,0,0,0,0,0,2
+South Korea,2019,Illegal catches,0,0,0,0,0,0,0,6,0,0,0,0,0,6
+South Korea,2020,Illegal catches,0,0,0,0,0,0,0,2,0,0,0,0,0,2
+South Korea,2021,Illegal catches,0,0,0,0,0,0,0,12,0,0,0,0,0,12
+South Korea,2022,Illegal catches,0,0,0,0,0,0,0,5,0,0,0,0,0,5
+South Korea,2023,Illegal catches,0,0,0,0,0,0,0,17,0,0,0,0,0,17
+South Korea,2024,Illegal catches,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+USSR,1985,Commercial under objection,0,0,0,0,0,0,0,0,3028,0,0,0,0,3028
+USSR,1986,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,169,0,0,0,169
+USSR,1986,Commercial under objection,0,0,0,0,0,0,0,0,3028,0,0,0,0,3028
+USSR,1987,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,158,0,0,0,158
+USSR,1988,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,150,0,0,0,150
+USSR,1989,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,179,0,0,0,179
+USSR,1990,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,162,0,0,0,162
+USSR,1991,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,169,0,0,0,169
+United States,1986,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,2,28,0,0,30
+United States,1987,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,1,31,0,0,32
+United States,1988,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,1,29,0,0,30
+United States,1989,Aboriginal subsistence catches,0,0,0,0,0,0,0,2,0,1,26,0,0,29
+United States,1990,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,44,0,0,44
+United States,1991,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,47,0,0,47
+United States,1992,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,50,0,0,50
+United States,1993,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,52,0,0,52
+United States,1994,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,46,0,0,46
+United States,1995,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,2,57,0,0,59
+United States,1996,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,43,0,0,43
+United States,1997,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,66,0,0,66
+United States,1998,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,54,0,0,54
+United States,1999,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,1,47,0,0,48
+United States,2000,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,47,0,0,47
+United States,2001,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,75,0,0,75
+United States,2002,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,50,0,0,50
+United States,2003,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,41,0,0,41
+United States,2004,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,44,0,0,44
+United States,2005,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,68,0,0,68
+United States,2006,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,39,0,0,39
+United States,2007,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,1,63,0,0,64
+United States,2008,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,50,0,0,50
+United States,2009,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,38,0,0,38
+United States,2010,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,71,0,0,71
+United States,2011,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,51,0,0,51
+United States,2012,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,69,0,0,69
+United States,2013,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,57,0,0,57
+United States,2014,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,53,0,0,53
+United States,2015,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,49,0,0,49
+United States,2016,Aboriginal subsistence catches,0,0,0,0,1,0,0,2,0,0,59,0,0,62
+United States,2017,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,1,57,0,0,58
+United States,2018,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,1,68,0,0,69
+United States,2019,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,36,0,0,36
+United States,2020,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,69,0,0,69
+United States,2021,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,70,0,0,70
+United States,2022,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,68,0,0,68
+United States,2023,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,55,0,0,55
+United States,2024,Aboriginal subsistence catches,0,0,0,0,0,0,0,0,0,0,64,0,0,64
+United States,2024,Illegal catches,0,0,0,0,0,0,0,0,0,0,2,0,0,2

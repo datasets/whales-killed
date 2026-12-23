@@ -1,0 +1,943 @@
+{
+  "name": "whales-killed",
+  "title": "Whales Killed by Year and Species",
+  "description": "Whaling killed 82,000 large whales in 1964 and about 1,100 in 2024. Whales killed every year since 1900 by species, and since 1986 by country and by type of whaling, subsistence hunts included.",
+  "keywords": [
+    "whales killed per year",
+    "whaling statistics",
+    "whale catches",
+    "whaling by country",
+    "blue whales killed",
+    "commercial whaling",
+    "aboriginal subsistence whaling",
+    "international whaling commission",
+    "japan whaling",
+    "norway whaling"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0, for Our World in Data's work on the figures",
+      "path": "https://ourworldindata.org/faqs"
+    },
+    {
+      "name": "IWC-copyright",
+      "title": "© International Whaling Commission, for its catch table (1986 on)",
+      "path": "https://iwc.int/management-and-conservation/whaling/total-catches"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rocha, Clapham and Ivashchenko (2014), Emptying the Oceans, Marine Fisheries Review 76(4)",
+      "path": "https://spo.nmfs.noaa.gov/content/emptying-oceans-summary-industrial-whaling-catches-20th-century"
+    },
+    {
+      "title": "International Whaling Commission, Total Catches",
+      "path": "https://iwc.int/management-and-conservation/whaling/total-catches"
+    },
+    {
+      "title": "Our World in Data, Number of whales killed",
+      "path": "https://ourworldindata.org/grapher/whale-catch"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 900,
+    "gate": {
+      "minRows": 11,
+      "key": [
+        "species"
+      ],
+      "maxKeyLoss": 0,
+      "resources": {
+        "data/world.csv": {
+          "minRows": 125,
+          "key": [
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "data/world-species.csv": {
+          "minRows": 1289,
+          "key": [
+            "year",
+            "species"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "data/countries.csv": {
+          "minRows": 330,
+          "key": [
+            "country",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 5
+        },
+        "data/catches.csv": {
+          "minRows": 520,
+          "key": [
+            "country",
+            "year",
+            "type",
+            "species"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 12
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/world.csv",
+      "name": "world",
+      "title": "Whales killed worldwide each year since 1900",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the catch. An Antarctic season, which runs over the new year, counts in the year it starts.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "whales_killed",
+            "type": "integer",
+            "description": "Large whales killed, all species together. From 1986, whales killed but lost at sea are included.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "northern_hemisphere",
+            "type": "integer",
+            "description": "Killed north of the equator. Blank from 1986, when the source stops splitting them.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "southern_hemisphere",
+            "type": "integer",
+            "description": "Killed south of the equator. Blank from 1986.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "coverage",
+            "type": "string",
+            "description": "What is counted. industrial whaling (1900–1985): whales handled by shore stations and factory ships; subsistence hunts are left out. all reported whaling (from 1986): everything in the International Whaling Commission's table, subsistence hunts included.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "industrial whaling",
+                "all reported whaling"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/world-species.csv",
+      "name": "world-species",
+      "title": "Whales killed worldwide each year, by species",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "species"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the catch. An Antarctic season, which runs over the new year, counts in the year it starts.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Whale species. Minke is common and Antarctic minke together; Blue includes pygmy blue. Bowhead has rows from 1986 only. Unspecified is whales whose species was not recorded.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Blue",
+                "Fin",
+                "Sperm",
+                "Humpback",
+                "Sei",
+                "Bryde's",
+                "Minke",
+                "Gray",
+                "Bowhead",
+                "Right",
+                "Unspecified"
+              ]
+            }
+          },
+          {
+            "name": "whales_killed",
+            "type": "integer",
+            "description": "Whales of this species killed in the year. 0 means none was reported.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "northern_hemisphere",
+            "type": "integer",
+            "description": "Killed north of the equator. Blank from 1986, when the source stops splitting them.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "southern_hemisphere",
+            "type": "integer",
+            "description": "Killed south of the equator. Blank from 1986.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "coverage",
+            "type": "string",
+            "description": "What is counted. industrial whaling (1900–1985): whales handled by shore stations and factory ships; subsistence hunts are left out. all reported whaling (from 1986): everything in the International Whaling Commission's table, subsistence hunts included.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "industrial whaling",
+                "all reported whaling"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/countries.csv",
+      "name": "countries",
+      "title": "Whales killed by each country each year since 1986, by type of whaling",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the company or people doing the whaling. Greenland's whales are listed under Denmark in the source.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the catch. An Antarctic season, which runs over the new year, counts in the year it starts.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter ISO code. GRL is Greenland; blank for the USSR."
+          },
+          {
+            "name": "whales_killed",
+            "type": "integer",
+            "description": "Whales killed, all types of whaling together. There is no row for a year the source doesn't list for that country.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "commercial",
+            "type": "integer",
+            "description": "Killed in commercial whaling, including whaling under a formal objection or reservation to the ban.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "aboriginal_subsistence",
+            "type": "integer",
+            "description": "Killed in subsistence hunts by Indigenous peoples and by the islanders of Bequia in Saint Vincent.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "special_permit",
+            "type": "integer",
+            "description": "Killed under a national permit for scientific research.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "illegal",
+            "type": "integer",
+            "description": "Listed as illegal in the International Whaling Commission's table.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "unclassified",
+            "type": "integer",
+            "description": "Indonesia's catch, which the source marks only as U.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/catches.csv",
+      "name": "catches",
+      "title": "Whales killed by country, year, type of whaling and species, since 1986",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "year",
+          "type",
+          "species"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the company or people doing the whaling. Greenland's whales are listed under Denmark in the source.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the catch. An Antarctic season, which runs over the new year, counts in the year it starts.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "Type of whaling, as in countries.csv.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "commercial",
+                "aboriginal subsistence",
+                "special permit",
+                "illegal",
+                "unclassified"
+              ]
+            }
+          },
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Whale species. Minke is common and Antarctic minke together; Blue includes pygmy blue. Bowhead has rows from 1986 only. Unspecified is whales whose species was not recorded.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Blue",
+                "Fin",
+                "Sperm",
+                "Humpback",
+                "Sei",
+                "Bryde's",
+                "Minke",
+                "Gray",
+                "Bowhead",
+                "Right",
+                "Unspecified"
+              ]
+            }
+          },
+          {
+            "name": "whales_killed",
+            "type": "integer",
+            "description": "Whales killed. Combinations with none are left out.",
+            "constraints": {
+              "required": true,
+              "minimum": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/species.csv",
+      "name": "species",
+      "title": "Totals and peak year for each whale species since 1900",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "species"
+        ],
+        "fields": [
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Whale species. Minke is common and Antarctic minke together; Blue includes pygmy blue. Bowhead has rows from 1986 only. Unspecified is whales whose species was not recorded.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Blue",
+                "Fin",
+                "Sperm",
+                "Humpback",
+                "Sei",
+                "Bryde's",
+                "Minke",
+                "Gray",
+                "Bowhead",
+                "Right",
+                "Unspecified"
+              ]
+            }
+          },
+          {
+            "name": "whales_killed_since_1900",
+            "type": "integer",
+            "description": "Total from 1900 to the newest year. Includes about 10,800 Soviet catches known only as a sum for 1948–1979, which are not in the yearly files.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "killed_1900_to_1985",
+            "type": "integer",
+            "description": "Killed by industrial whaling, 1900–1985. Blank for bowhead whales, which the source for those years leaves out.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "killed_since_1986",
+            "type": "integer",
+            "description": "Killed since 1986, all reported whaling.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "peak_year",
+            "type": "integer",
+            "description": "Year with the most killed. Blank for unspecified whales."
+          },
+          {
+            "name": "killed_in_peak_year",
+            "type": "integer",
+            "description": "Whales killed in that year.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "last_year_killed",
+            "type": "integer",
+            "description": "Newest year with at least one killed.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "killed_in_newest_year",
+            "type": "integer",
+            "description": "Killed in the newest year, 2024.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "whales-killed-per-year",
+      "title": "Whaling killed 82,000 whales in 1964. In 2024 it killed about 1,100",
+      "description": "Large whales killed each year. Blue whales peaked first, at nearly 31,000 in 1930. More than 22,000 fin whales were killed every year of the 1950s, and 36,000 sperm whales in 1966. Subsistence hunts are counted from 1986; a commercial whaling ban began with the 1985/86 season.",
+      "resources": [
+        "world-species"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.whales_killed)",
+            "as": "v"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "format": "d",
+              "tickCount": 8,
+              "grid": false
+            },
+            "scale": {
+              "nice": false,
+              "domainMin": 1900
+            }
+          },
+          "y": {
+            "type": "quantitative",
+            "title": "Whales killed per year",
+            "axis": {
+              "tickCount": 5,
+              "format": ",d"
+            }
+          }
+        },
+        "layer": [
+          {
+            "transform": [
+              {
+                "aggregate": [
+                  {
+                    "op": "sum",
+                    "field": "v",
+                    "as": "all"
+                  }
+                ],
+                "groupby": [
+                  "yr"
+                ]
+              }
+            ],
+            "mark": {
+              "type": "area",
+              "color": "#dfe3e8"
+            },
+            "encoding": {
+              "y": {
+                "field": "all",
+                "type": "quantitative",
+                "title": "Whales killed per year"
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "all",
+                  "title": "All whales",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": {
+                  "field": "species",
+                  "oneOf": [
+                    "Blue",
+                    "Fin",
+                    "Sperm"
+                  ]
+                }
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.25
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "color": {
+                "field": "species",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Blue",
+                    "Fin",
+                    "Sperm"
+                  ],
+                  "range": [
+                    "#2563eb",
+                    "#8b929d",
+                    "#111827"
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "species",
+                  "title": "Species"
+                },
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "Whales killed",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.species === 'Blue' && datum.yr === 1930"
+              },
+              {
+                "calculate": "'Blue whales'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -4,
+              "dy": -6,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#2563eb"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.species === 'Fin' && datum.yr === 1954"
+              },
+              {
+                "calculate": "'Fin whales'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dx": -14,
+              "dy": -10,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.species === 'Sperm' && datum.yr === 1966"
+              },
+              {
+                "calculate": "'Sperm whales'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dx": 0,
+              "dy": -10,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "aggregate": [
+                  {
+                    "op": "sum",
+                    "field": "v",
+                    "as": "all"
+                  }
+                ],
+                "groupby": [
+                  "yr"
+                ]
+              },
+              {
+                "filter": "datum.yr === 1964"
+              },
+              {
+                "calculate": "'All large whales: ' + format(round(datum.all / 1000) * 1000, ',d') + ' in 1964'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -8,
+              "dy": -2,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "y": {
+                "field": "all",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "whales-killed-by-country",
+      "title": "Norway killed 415 whales in 2024 and Japan 322, two-thirds of the world total",
+      "description": "Large whales killed in 2024, by country and type of whaling. Subsistence hunts, which are legal, account for 345 of the 1,085: mostly minke whales in Greenland, gray whales in Russia and bowhead whales in Alaska. South Korea's one whale and two of the US total are listed as illegal.",
+      "resources": [
+        "countries"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": {
+          "step": 30
+        },
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "newest"
+              }
+            ]
+          },
+          {
+            "filter": "datum.yr === datum.newest && toNumber(datum.whales_killed) > 0"
+          },
+          {
+            "calculate": "toNumber(datum.whales_killed)",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.country === 'Greenland (Denmark)' ? 'Greenland' : datum.country === 'Saint Vincent and the Grenadines' ? 'Saint Vincent' : datum.country",
+            "as": "place"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "place",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "v",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "ticks": false,
+              "domain": false,
+              "labelLimit": 160
+            }
+          },
+          "x": {
+            "type": "quantitative",
+            "title": "Whales killed in 2024",
+            "axis": {
+              "tickCount": 5,
+              "grid": false
+            },
+            "scale": {
+              "domain": [
+                0,
+                460
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "transform": [
+              {
+                "fold": [
+                  "commercial",
+                  "aboriginal_subsistence",
+                  "illegal"
+                ],
+                "as": [
+                  "k",
+                  "n"
+                ]
+              },
+              {
+                "calculate": "toNumber(datum.n)",
+                "as": "n"
+              },
+              {
+                "filter": "datum.n > 0"
+              },
+              {
+                "calculate": "datum.k === 'commercial' ? 'Commercial' : datum.k === 'illegal' ? 'Listed as illegal' : 'Subsistence'",
+                "as": "kind"
+              }
+            ],
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "x": {
+                "field": "n",
+                "type": "quantitative",
+                "stack": "zero",
+                "title": "Whales killed in 2024"
+              },
+              "color": {
+                "field": "kind",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "Commercial",
+                    "Subsistence",
+                    "Listed as illegal"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#b6bcc6",
+                    "#2563eb"
+                  ]
+                },
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "place",
+                  "title": "Country"
+                },
+                {
+                  "field": "kind",
+                  "title": "Type"
+                },
+                {
+                  "field": "n",
+                  "title": "Whales killed",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": ",d"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

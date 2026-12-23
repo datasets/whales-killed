@@ -1,0 +1,1290 @@
+year,species,whales_killed,northern_hemisphere,southern_hemisphere,coverage
+1900,Blue,381,381,0,industrial whaling
+1900,Fin,502,502,0,industrial whaling
+1900,Sperm,0,0,0,industrial whaling
+1900,Humpback,139,131,8,industrial whaling
+1900,Sei,40,40,0,industrial whaling
+1900,Bryde's,0,0,0,industrial whaling
+1900,Minke,0,0,0,industrial whaling
+1900,Gray,0,0,0,industrial whaling
+1900,Right,0,0,0,industrial whaling
+1900,Unspecified,597,597,0,industrial whaling
+1901,Blue,299,299,0,industrial whaling
+1901,Fin,570,570,0,industrial whaling
+1901,Sperm,8,8,0,industrial whaling
+1901,Humpback,316,308,8,industrial whaling
+1901,Sei,29,29,0,industrial whaling
+1901,Bryde's,0,0,0,industrial whaling
+1901,Minke,0,0,0,industrial whaling
+1901,Gray,0,0,0,industrial whaling
+1901,Right,0,0,0,industrial whaling
+1901,Unspecified,1029,1029,0,industrial whaling
+1902,Blue,142,142,0,industrial whaling
+1902,Fin,673,673,0,industrial whaling
+1902,Sperm,2,2,0,industrial whaling
+1902,Humpback,431,423,8,industrial whaling
+1902,Sei,58,58,0,industrial whaling
+1902,Bryde's,0,0,0,industrial whaling
+1902,Minke,0,0,0,industrial whaling
+1902,Gray,0,0,0,industrial whaling
+1902,Right,2,2,0,industrial whaling
+1902,Unspecified,1643,1643,0,industrial whaling
+1903,Blue,492,492,0,industrial whaling
+1903,Fin,988,988,0,industrial whaling
+1903,Sperm,152,152,0,industrial whaling
+1903,Humpback,731,722,9,industrial whaling
+1903,Sei,106,106,0,industrial whaling
+1903,Bryde's,0,0,0,industrial whaling
+1903,Minke,0,0,0,industrial whaling
+1903,Gray,0,0,0,industrial whaling
+1903,Right,2,2,0,industrial whaling
+1903,Unspecified,966,966,0,industrial whaling
+1904,Blue,873,862,11,industrial whaling
+1904,Fin,1949,1945,4,industrial whaling
+1904,Sperm,13,13,0,industrial whaling
+1904,Humpback,885,697,188,industrial whaling
+1904,Sei,176,176,0,industrial whaling
+1904,Bryde's,0,0,0,industrial whaling
+1904,Minke,0,0,0,industrial whaling
+1904,Gray,0,0,0,industrial whaling
+1904,Right,2,2,0,industrial whaling
+1904,Unspecified,651,651,0,industrial whaling
+1905,Blue,1053,1002,51,industrial whaling
+1905,Fin,1986,1882,104,industrial whaling
+1905,Sperm,14,11,3,industrial whaling
+1905,Humpback,642,323,319,industrial whaling
+1905,Sei,233,136,97,industrial whaling
+1905,Bryde's,0,0,0,industrial whaling
+1905,Minke,0,0,0,industrial whaling
+1905,Gray,0,0,0,industrial whaling
+1905,Right,16,0,16,industrial whaling
+1905,Unspecified,877,747,130,industrial whaling
+1906,Blue,545,477,68,industrial whaling
+1906,Fin,1272,1179,93,industrial whaling
+1906,Sperm,11,10,1,industrial whaling
+1906,Humpback,772,323,449,industrial whaling
+1906,Sei,473,473,0,industrial whaling
+1906,Bryde's,0,0,0,industrial whaling
+1906,Minke,0,0,0,industrial whaling
+1906,Gray,0,0,0,industrial whaling
+1906,Right,87,6,81,industrial whaling
+1906,Unspecified,1461,1033,428,industrial whaling
+1907,Blue,497,391,106,industrial whaling
+1907,Fin,1487,1365,122,industrial whaling
+1907,Sperm,16,16,0,industrial whaling
+1907,Humpback,1692,293,1399,industrial whaling
+1907,Sei,476,476,0,industrial whaling
+1907,Bryde's,0,0,0,industrial whaling
+1907,Minke,0,0,0,industrial whaling
+1907,Gray,0,0,0,industrial whaling
+1907,Right,118,25,93,industrial whaling
+1907,Unspecified,2660,2140,520,industrial whaling
+1908,Blue,722,412,310,industrial whaling
+1908,Fin,1886,1576,310,industrial whaling
+1908,Sperm,14,13,1,industrial whaling
+1908,Humpback,3932,510,3422,industrial whaling
+1908,Sei,864,646,218,industrial whaling
+1908,Bryde's,0,0,0,industrial whaling
+1908,Minke,0,0,0,industrial whaling
+1908,Gray,0,0,0,industrial whaling
+1908,Right,96,28,68,industrial whaling
+1908,Unspecified,1524,1478,46,industrial whaling
+1909,Blue,584,372,212,industrial whaling
+1909,Fin,2327,1890,437,industrial whaling
+1909,Sperm,75,69,6,industrial whaling
+1909,Humpback,6472,679,5793,industrial whaling
+1909,Sei,1109,763,346,industrial whaling
+1909,Bryde's,3,0,3,industrial whaling
+1909,Minke,0,0,0,industrial whaling
+1909,Gray,0,0,0,industrial whaling
+1909,Right,100,27,73,industrial whaling
+1909,Unspecified,1167,928,239,industrial whaling
+1910,Blue,701,336,365,industrial whaling
+1910,Fin,2452,1731,721,industrial whaling
+1910,Sperm,78,78,0,industrial whaling
+1910,Humpback,11089,888,10201,industrial whaling
+1910,Sei,728,503,225,industrial whaling
+1910,Bryde's,0,0,0,industrial whaling
+1910,Minke,0,0,0,industrial whaling
+1910,Gray,0,0,0,industrial whaling
+1910,Right,118,19,99,industrial whaling
+1910,Unspecified,2038,1304,734,industrial whaling
+1911,Blue,1869,577,1292,industrial whaling
+1911,Fin,4739,2705,2034,industrial whaling
+1911,Sperm,258,238,20,industrial whaling
+1911,Humpback,13126,1296,11830,industrial whaling
+1911,Sei,619,581,38,industrial whaling
+1911,Bryde's,73,0,73,industrial whaling
+1911,Minke,0,0,0,industrial whaling
+1911,Gray,122,122,0,industrial whaling
+1911,Right,110,3,107,industrial whaling
+1911,Unspecified,1472,185,1287,industrial whaling
+1912,Blue,3195,605,2590,industrial whaling
+1912,Fin,7244,2112,5132,industrial whaling
+1912,Sperm,658,178,480,industrial whaling
+1912,Humpback,12320,1135,11185,industrial whaling
+1912,Sei,565,390,175,industrial whaling
+1912,Bryde's,187,0,187,industrial whaling
+1912,Minke,0,0,0,industrial whaling
+1912,Gray,193,193,0,industrial whaling
+1912,Right,36,13,23,industrial whaling
+1912,Unspecified,738,319,419,industrial whaling
+1913,Blue,3360,248,3112,industrial whaling
+1913,Fin,7612,1905,5707,industrial whaling
+1913,Sperm,729,204,525,industrial whaling
+1913,Humpback,11326,773,10553,industrial whaling
+1913,Sei,1622,567,1055,industrial whaling
+1913,Bryde's,126,0,126,industrial whaling
+1913,Minke,0,0,0,industrial whaling
+1913,Gray,132,132,0,industrial whaling
+1913,Right,81,3,78,industrial whaling
+1913,Unspecified,288,27,261,industrial whaling
+1914,Blue,5776,400,5376,industrial whaling
+1914,Fin,7558,2661,4897,industrial whaling
+1914,Sperm,1061,380,681,industrial whaling
+1914,Humpback,8648,1043,7605,industrial whaling
+1914,Sei,952,554,398,industrial whaling
+1914,Bryde's,51,0,51,industrial whaling
+1914,Minke,1,1,0,industrial whaling
+1914,Gray,174,174,0,industrial whaling
+1914,Right,32,7,25,industrial whaling
+1914,Unspecified,83,83,0,industrial whaling
+1915,Blue,5876,174,5702,industrial whaling
+1915,Fin,7885,1735,6150,industrial whaling
+1915,Sperm,1078,312,766,industrial whaling
+1915,Humpback,4482,594,3888,industrial whaling
+1915,Sei,829,731,98,industrial whaling
+1915,Bryde's,96,0,96,industrial whaling
+1915,Minke,11,10,1,industrial whaling
+1915,Gray,139,139,0,industrial whaling
+1915,Right,44,8,36,industrial whaling
+1915,Unspecified,140,0,140,industrial whaling
+1916,Blue,4605,164,4441,industrial whaling
+1916,Fin,4400,1444,2956,industrial whaling
+1916,Sperm,1122,438,684,industrial whaling
+1916,Humpback,1199,455,744,industrial whaling
+1916,Sei,560,461,99,industrial whaling
+1916,Bryde's,26,0,26,industrial whaling
+1916,Minke,0,0,0,industrial whaling
+1916,Gray,78,78,0,industrial whaling
+1916,Right,29,9,20,industrial whaling
+1916,Unspecified,531,61,470,industrial whaling
+1917,Blue,3394,235,3159,industrial whaling
+1917,Fin,3310,1045,2265,industrial whaling
+1917,Sperm,469,278,191,industrial whaling
+1917,Humpback,666,350,316,industrial whaling
+1917,Sei,837,728,109,industrial whaling
+1917,Bryde's,0,0,0,industrial whaling
+1917,Minke,11,6,5,industrial whaling
+1917,Gray,69,69,0,industrial whaling
+1917,Right,62,2,60,industrial whaling
+1917,Unspecified,0,0,0,industrial whaling
+1918,Blue,2359,140,2219,industrial whaling
+1918,Fin,4927,1724,3203,industrial whaling
+1918,Sperm,953,729,224,industrial whaling
+1918,Humpback,646,306,340,industrial whaling
+1918,Sei,1132,1027,105,industrial whaling
+1918,Bryde's,32,0,32,industrial whaling
+1918,Minke,7,7,0,industrial whaling
+1918,Gray,104,104,0,industrial whaling
+1918,Right,21,3,18,industrial whaling
+1918,Unspecified,104,104,0,industrial whaling
+1919,Blue,2168,161,2007,industrial whaling
+1919,Fin,5174,1486,3688,industrial whaling
+1919,Sperm,1165,614,551,industrial whaling
+1919,Humpback,1140,597,543,industrial whaling
+1919,Sei,1165,918,247,industrial whaling
+1919,Bryde's,16,0,16,industrial whaling
+1919,Minke,14,14,0,industrial whaling
+1919,Gray,46,46,0,industrial whaling
+1919,Right,26,5,21,industrial whaling
+1919,Unspecified,70,70,0,industrial whaling
+1920,Blue,3265,242,3023,industrial whaling
+1920,Fin,7577,1653,5924,industrial whaling
+1920,Sperm,833,424,409,industrial whaling
+1920,Humpback,1357,790,567,industrial whaling
+1920,Sei,1188,1081,107,industrial whaling
+1920,Bryde's,17,0,17,industrial whaling
+1920,Minke,6,6,0,industrial whaling
+1920,Gray,68,68,0,industrial whaling
+1920,Right,21,5,16,industrial whaling
+1920,Unspecified,84,41,43,industrial whaling
+1921,Blue,4697,60,4637,industrial whaling
+1921,Fin,3806,1019,2787,industrial whaling
+1921,Sperm,809,387,422,industrial whaling
+1921,Humpback,701,331,370,industrial whaling
+1921,Sei,715,565,150,industrial whaling
+1921,Bryde's,0,0,0,industrial whaling
+1921,Minke,21,20,1,industrial whaling
+1921,Gray,116,116,0,industrial whaling
+1921,Right,16,8,8,industrial whaling
+1921,Unspecified,11,11,0,industrial whaling
+1922,Blue,6950,163,6787,industrial whaling
+1922,Fin,6203,1864,4339,industrial whaling
+1922,Sperm,1090,840,250,industrial whaling
+1922,Humpback,2703,993,1710,industrial whaling
+1922,Sei,695,552,143,industrial whaling
+1922,Bryde's,3,0,3,industrial whaling
+1922,Minke,20,20,0,industrial whaling
+1922,Gray,49,49,0,industrial whaling
+1922,Right,9,5,4,industrial whaling
+1922,Unspecified,13,13,0,industrial whaling
+1923,Blue,5100,174,4926,industrial whaling
+1923,Fin,6520,2606,3914,industrial whaling
+1923,Sperm,1011,712,299,industrial whaling
+1923,Humpback,2505,933,1572,industrial whaling
+1923,Sei,1191,801,390,industrial whaling
+1923,Bryde's,11,0,11,industrial whaling
+1923,Minke,20,20,0,industrial whaling
+1923,Gray,27,27,0,industrial whaling
+1923,Right,26,11,15,industrial whaling
+1923,Unspecified,20,20,0,industrial whaling
+1924,Blue,6975,261,6714,industrial whaling
+1924,Fin,8547,3183,5364,industrial whaling
+1924,Sperm,1077,640,437,industrial whaling
+1924,Humpback,2044,624,1420,industrial whaling
+1924,Sei,1633,961,672,industrial whaling
+1924,Bryde's,84,0,84,industrial whaling
+1924,Minke,20,20,0,industrial whaling
+1924,Gray,18,18,0,industrial whaling
+1924,Right,22,11,11,industrial whaling
+1924,Unspecified,0,0,0,industrial whaling
+1925,Blue,6517,321,6196,industrial whaling
+1925,Fin,13906,3733,10173,industrial whaling
+1925,Sperm,1587,780,807,industrial whaling
+1925,Humpback,3771,1085,2686,industrial whaling
+1925,Sei,1348,944,404,industrial whaling
+1925,Bryde's,31,2,29,industrial whaling
+1925,Minke,20,20,0,industrial whaling
+1925,Gray,142,142,0,industrial whaling
+1925,Right,27,10,17,industrial whaling
+1925,Unspecified,44,44,0,industrial whaling
+1926,Blue,9014,351,8663,industrial whaling
+1926,Fin,10657,3638,7019,industrial whaling
+1926,Sperm,1680,937,743,industrial whaling
+1926,Humpback,3013,1135,1878,industrial whaling
+1926,Sei,2113,858,1255,industrial whaling
+1926,Bryde's,78,18,60,industrial whaling
+1926,Minke,13,13,0,industrial whaling
+1926,Gray,53,53,0,industrial whaling
+1926,Right,36,10,26,industrial whaling
+1926,Unspecified,18,18,0,industrial whaling
+1927,Blue,10535,257,10278,industrial whaling
+1927,Fin,8417,2464,5953,industrial whaling
+1927,Sperm,1591,783,808,industrial whaling
+1927,Humpback,2563,1218,1345,industrial whaling
+1927,Sei,2133,790,1343,industrial whaling
+1927,Bryde's,31,0,31,industrial whaling
+1927,Minke,13,13,0,industrial whaling
+1927,Gray,42,42,0,industrial whaling
+1927,Right,16,10,6,industrial whaling
+1927,Unspecified,260,0,260,industrial whaling
+1928,Blue,14833,500,14333,industrial whaling
+1928,Fin,9778,2070,7708,industrial whaling
+1928,Sperm,2108,1012,1096,industrial whaling
+1928,Humpback,1964,556,1408,industrial whaling
+1928,Sei,1985,538,1447,industrial whaling
+1928,Bryde's,60,0,60,industrial whaling
+1928,Minke,9,9,0,industrial whaling
+1928,Gray,21,21,0,industrial whaling
+1928,Right,15,11,4,industrial whaling
+1928,Unspecified,0,0,0,industrial whaling
+1929,Blue,19171,409,18762,industrial whaling
+1929,Fin,14650,1747,12903,industrial whaling
+1929,Sperm,2335,997,1338,industrial whaling
+1929,Humpback,1474,340,1134,industrial whaling
+1929,Sei,1049,587,462,industrial whaling
+1929,Bryde's,27,0,27,industrial whaling
+1929,Minke,15,15,0,industrial whaling
+1929,Gray,14,14,0,industrial whaling
+1929,Right,19,7,12,industrial whaling
+1929,Unspecified,10,0,10,industrial whaling
+1930,Blue,30727,237,30490,industrial whaling
+1930,Fin,12900,1729,11171,industrial whaling
+1930,Sperm,1677,1001,676,industrial whaling
+1930,Humpback,1772,331,1441,industrial whaling
+1930,Sei,929,571,358,industrial whaling
+1930,Bryde's,14,0,14,industrial whaling
+1930,Minke,60,60,0,industrial whaling
+1930,Gray,30,30,0,industrial whaling
+1930,Right,6,2,4,industrial whaling
+1930,Unspecified,300,300,0,industrial whaling
+1931,Blue,6732,75,6657,industrial whaling
+1931,Fin,4215,879,3336,industrial whaling
+1931,Sperm,565,368,197,industrial whaling
+1931,Humpback,527,109,418,industrial whaling
+1931,Sei,522,478,44,industrial whaling
+1931,Bryde's,0,0,0,industrial whaling
+1931,Minke,194,194,0,industrial whaling
+1931,Gray,11,11,0,industrial whaling
+1931,Right,8,8,0,industrial whaling
+1931,Unspecified,3,3,0,industrial whaling
+1932,Blue,19180,157,19023,industrial whaling
+1932,Fin,6550,1033,5517,industrial whaling
+1932,Sperm,924,470,454,industrial whaling
+1932,Humpback,735,229,506,industrial whaling
+1932,Sei,490,455,35,industrial whaling
+1932,Bryde's,0,0,0,industrial whaling
+1932,Minke,369,369,0,industrial whaling
+1932,Gray,17,17,0,industrial whaling
+1932,Right,43,20,23,industrial whaling
+1932,Unspecified,0,0,0,industrial whaling
+1933,Blue,17542,86,17456,industrial whaling
+1933,Fin,9197,1373,7824,industrial whaling
+1933,Sperm,1987,903,1084,industrial whaling
+1933,Humpback,1391,302,1089,industrial whaling
+1933,Sei,447,421,26,industrial whaling
+1933,Bryde's,0,0,0,industrial whaling
+1933,Minke,546,546,0,industrial whaling
+1933,Gray,106,106,0,industrial whaling
+1933,Right,18,4,14,industrial whaling
+1933,Unspecified,5,5,0,industrial whaling
+1934,Blue,16719,94,16625,industrial whaling
+1934,Fin,14395,1167,13228,industrial whaling
+1934,Sperm,2207,961,1246,industrial whaling
+1934,Humpback,3575,292,3283,industrial whaling
+1934,Sei,812,488,324,industrial whaling
+1934,Bryde's,0,0,0,industrial whaling
+1934,Minke,731,731,0,industrial whaling
+1934,Gray,154,154,0,industrial whaling
+1934,Right,17,0,17,industrial whaling
+1934,Unspecified,706,506,200,industrial whaling
+1935,Blue,18064,172,17892,industrial whaling
+1935,Fin,11275,981,10294,industrial whaling
+1935,Sperm,2323,1132,1191,industrial whaling
+1935,Humpback,5280,374,4906,industrial whaling
+1935,Sei,698,511,187,industrial whaling
+1935,Bryde's,0,0,0,industrial whaling
+1935,Minke,908,908,0,industrial whaling
+1935,Gray,144,144,0,industrial whaling
+1935,Right,32,2,30,industrial whaling
+1935,Unspecified,659,615,44,industrial whaling
+1936,Blue,14755,85,14670,industrial whaling
+1936,Fin,16983,1118,15865,industrial whaling
+1936,Sperm,5715,1566,4149,industrial whaling
+1936,Humpback,9077,271,8806,industrial whaling
+1936,Sei,1309,506,803,industrial whaling
+1936,Bryde's,7,0,7,industrial whaling
+1936,Minke,1078,1078,0,industrial whaling
+1936,Gray,188,188,0,industrial whaling
+1936,Right,4,0,4,industrial whaling
+1936,Unspecified,613,613,0,industrial whaling
+1937,Blue,15297,123,15174,industrial whaling
+1937,Fin,31451,2005,29446,industrial whaling
+1937,Sperm,7486,1865,5621,industrial whaling
+1937,Humpback,7469,263,7206,industrial whaling
+1937,Sei,907,622,285,industrial whaling
+1937,Bryde's,36,0,36,industrial whaling
+1937,Minke,1283,1283,0,industrial whaling
+1937,Gray,14,14,0,industrial whaling
+1937,Right,14,6,8,industrial whaling
+1937,Unspecified,1,0,1,industrial whaling
+1938,Blue,14231,56,14175,industrial whaling
+1938,Fin,22556,1077,21479,industrial whaling
+1938,Sperm,5582,1618,3964,industrial whaling
+1938,Humpback,3931,121,3810,industrial whaling
+1938,Sei,791,658,133,industrial whaling
+1938,Bryde's,0,0,0,industrial whaling
+1938,Minke,1422,1422,0,industrial whaling
+1938,Gray,54,54,0,industrial whaling
+1938,Right,15,0,15,industrial whaling
+1938,Unspecified,212,208,4,industrial whaling
+1939,Blue,11566,41,11525,industrial whaling
+1939,Fin,20567,1237,19330,industrial whaling
+1939,Sperm,4867,1909,2958,industrial whaling
+1939,Humpback,514,221,293,industrial whaling
+1939,Sei,874,736,138,industrial whaling
+1939,Bryde's,4,4,0,industrial whaling
+1939,Minke,987,987,0,industrial whaling
+1939,Gray,29,29,0,industrial whaling
+1939,Right,7,0,7,industrial whaling
+1939,Unspecified,1949,0,1949,industrial whaling
+1940,Blue,5028,53,4975,industrial whaling
+1940,Fin,9035,867,8168,industrial whaling
+1940,Sperm,3744,2378,1366,industrial whaling
+1940,Humpback,3168,201,2967,industrial whaling
+1940,Sei,571,432,139,industrial whaling
+1940,Bryde's,0,0,0,industrial whaling
+1940,Minke,727,727,0,industrial whaling
+1940,Gray,105,105,0,industrial whaling
+1940,Right,1,1,0,industrial whaling
+1940,Unspecified,34,8,26,industrial whaling
+1941,Blue,144,79,65,industrial whaling
+1941,Fin,2516,1134,1382,industrial whaling
+1941,Sperm,4951,2388,2563,industrial whaling
+1941,Humpback,262,81,181,industrial whaling
+1941,Sei,749,692,57,industrial whaling
+1941,Bryde's,0,0,0,industrial whaling
+1941,Minke,2365,2365,0,industrial whaling
+1941,Gray,57,57,0,industrial whaling
+1941,Right,5,5,0,industrial whaling
+1941,Unspecified,0,0,0,industrial whaling
+1942,Blue,147,20,127,industrial whaling
+1942,Fin,1747,767,980,industrial whaling
+1942,Sperm,4868,1325,3543,industrial whaling
+1942,Humpback,299,72,227,industrial whaling
+1942,Sei,394,308,86,industrial whaling
+1942,Bryde's,0,0,0,industrial whaling
+1942,Minke,2459,2459,0,industrial whaling
+1942,Gray,101,101,0,industrial whaling
+1942,Right,6,6,0,industrial whaling
+1942,Unspecified,0,0,0,industrial whaling
+1943,Blue,365,16,349,industrial whaling
+1943,Fin,2193,734,1459,industrial whaling
+1943,Sperm,5576,1821,3755,industrial whaling
+1943,Humpback,290,116,174,industrial whaling
+1943,Sei,630,399,231,industrial whaling
+1943,Bryde's,0,0,0,industrial whaling
+1943,Minke,1911,1911,0,industrial whaling
+1943,Gray,99,99,0,industrial whaling
+1943,Right,14,13,1,industrial whaling
+1943,Unspecified,0,0,0,industrial whaling
+1944,Blue,1057,7,1050,industrial whaling
+1944,Fin,2851,898,1953,industrial whaling
+1944,Sperm,2608,1748,860,industrial whaling
+1944,Humpback,338,75,263,industrial whaling
+1944,Sei,891,789,102,industrial whaling
+1944,Bryde's,0,0,0,industrial whaling
+1944,Minke,1610,1610,0,industrial whaling
+1944,Gray,6,6,0,industrial whaling
+1944,Right,3,3,0,industrial whaling
+1944,Unspecified,0,0,0,industrial whaling
+1945,Blue,3674,27,3647,industrial whaling
+1945,Fin,10276,847,9429,industrial whaling
+1945,Sperm,2112,1050,1062,industrial whaling
+1945,Humpback,482,21,461,industrial whaling
+1945,Sei,227,108,119,industrial whaling
+1945,Bryde's,0,0,0,industrial whaling
+1945,Minke,1878,1878,0,industrial whaling
+1945,Gray,58,58,0,industrial whaling
+1945,Right,1,1,0,industrial whaling
+1945,Unspecified,35,35,0,industrial whaling
+1946,Blue,9283,46,9237,industrial whaling
+1946,Fin,16389,1419,14970,industrial whaling
+1946,Sperm,4618,2187,2431,industrial whaling
+1946,Humpback,285,36,249,industrial whaling
+1946,Sei,1025,556,469,industrial whaling
+1946,Bryde's,29,29,0,industrial whaling
+1946,Minke,2013,2013,0,industrial whaling
+1946,Gray,22,22,0,industrial whaling
+1946,Right,1,0,1,industrial whaling
+1946,Unspecified,31,0,31,industrial whaling
+1947,Blue,7034,66,6968,industrial whaling
+1947,Fin,23225,1459,21766,industrial whaling
+1947,Sperm,9208,2420,6788,industrial whaling
+1947,Humpback,291,38,253,industrial whaling
+1947,Sei,1215,405,810,industrial whaling
+1947,Bryde's,213,158,55,industrial whaling
+1947,Minke,2716,2716,0,industrial whaling
+1947,Gray,31,31,0,industrial whaling
+1947,Right,0,0,0,industrial whaling
+1947,Unspecified,12,0,12,industrial whaling
+1948,Blue,7873,142,7731,industrial whaling
+1948,Fin,21999,2037,19962,industrial whaling
+1948,Sperm,11225,3046,8179,industrial whaling
+1948,Humpback,631,170,461,industrial whaling
+1948,Sei,1431,643,788,industrial whaling
+1948,Bryde's,353,115,238,industrial whaling
+1948,Minke,3893,3893,0,industrial whaling
+1948,Gray,0,0,0,industrial whaling
+1948,Right,1,1,0,industrial whaling
+1948,Unspecified,17,0,17,industrial whaling
+1949,Blue,6338,98,6240,industrial whaling
+1949,Fin,22405,1769,20636,industrial whaling
+1949,Sperm,7644,3303,4341,industrial whaling
+1949,Humpback,5982,113,5869,industrial whaling
+1949,Sei,2427,923,1504,industrial whaling
+1949,Bryde's,273,116,157,industrial whaling
+1949,Minke,4181,4180,1,industrial whaling
+1949,Gray,1,1,0,industrial whaling
+1949,Right,0,0,0,industrial whaling
+1949,Unspecified,1,0,1,industrial whaling
+1950,Blue,7180,73,7107,industrial whaling
+1950,Fin,22152,1992,20160,industrial whaling
+1950,Sperm,10391,4073,6318,industrial whaling
+1950,Humpback,5768,147,5621,industrial whaling
+1950,Sei,1577,420,1157,industrial whaling
+1950,Bryde's,343,243,100,industrial whaling
+1950,Minke,2275,2275,0,industrial whaling
+1950,Gray,0,0,0,industrial whaling
+1950,Right,0,0,0,industrial whaling
+1950,Unspecified,6,0,6,industrial whaling
+1951,Blue,5327,125,5202,industrial whaling
+1951,Fin,25973,2053,23920,industrial whaling
+1951,Sperm,20795,4943,15852,industrial whaling
+1951,Humpback,4891,103,4788,industrial whaling
+1951,Sei,2401,759,1642,industrial whaling
+1951,Bryde's,303,280,23,industrial whaling
+1951,Minke,3199,3195,4,industrial whaling
+1951,Gray,1,1,0,industrial whaling
+1951,Right,23,1,22,industrial whaling
+1951,Unspecified,0,0,0,industrial whaling
+1952,Blue,4152,147,4005,industrial whaling
+1952,Fin,25831,1886,23945,industrial whaling
+1952,Sperm,8572,4557,4015,industrial whaling
+1952,Humpback,3623,131,3492,industrial whaling
+1952,Sei,2812,960,1852,industrial whaling
+1952,Bryde's,411,411,0,industrial whaling
+1952,Minke,3904,3898,6,industrial whaling
+1952,Gray,0,0,0,industrial whaling
+1952,Right,9,0,9,industrial whaling
+1952,Unspecified,49,49,0,industrial whaling
+1953,Blue,3045,157,2888,industrial whaling
+1953,Fin,30404,1836,28568,industrial whaling
+1953,Sperm,10058,4681,5377,industrial whaling
+1953,Humpback,3074,122,2952,industrial whaling
+1953,Sei,2551,975,1576,industrial whaling
+1953,Bryde's,7,0,7,industrial whaling
+1953,Minke,2943,2931,12,industrial whaling
+1953,Gray,10,10,0,industrial whaling
+1953,Right,17,0,17,industrial whaling
+1953,Unspecified,29,29,0,industrial whaling
+1954,Blue,2758,223,2535,industrial whaling
+1954,Fin,31530,2697,28833,industrial whaling
+1954,Sperm,17936,5331,12605,industrial whaling
+1954,Humpback,4353,286,4067,industrial whaling
+1954,Sei,2007,1180,827,industrial whaling
+1954,Bryde's,0,0,0,industrial whaling
+1954,Minke,3952,3952,0,industrial whaling
+1954,Gray,0,0,0,industrial whaling
+1954,Right,34,0,34,industrial whaling
+1954,Unspecified,82,82,0,industrial whaling
+1955,Blue,1894,155,1739,industrial whaling
+1955,Fin,30452,2718,27734,industrial whaling
+1955,Sperm,16665,6539,10126,industrial whaling
+1955,Humpback,6363,195,6168,industrial whaling
+1955,Sei,1868,962,906,industrial whaling
+1955,Bryde's,0,0,0,industrial whaling
+1955,Minke,4876,4840,36,industrial whaling
+1955,Gray,0,0,0,industrial whaling
+1955,Right,18,0,18,industrial whaling
+1955,Unspecified,99,98,1,industrial whaling
+1956,Blue,1876,161,1715,industrial whaling
+1956,Fin,31093,2719,28374,industrial whaling
+1956,Sperm,16055,7800,8255,industrial whaling
+1956,Humpback,3405,256,3149,industrial whaling
+1956,Sei,3109,1154,1955,industrial whaling
+1956,Bryde's,14,0,14,industrial whaling
+1956,Minke,4383,4338,45,industrial whaling
+1956,Gray,0,0,0,industrial whaling
+1956,Right,51,2,49,industrial whaling
+1956,Unspecified,28,28,0,industrial whaling
+1957,Blue,1923,154,1769,industrial whaling
+1957,Fin,30901,3084,27817,industrial whaling
+1957,Sperm,20911,8593,12318,industrial whaling
+1957,Humpback,5104,330,4774,industrial whaling
+1957,Sei,4584,969,3615,industrial whaling
+1957,Bryde's,36,0,36,industrial whaling
+1957,Minke,4457,4444,13,industrial whaling
+1957,Gray,0,0,0,industrial whaling
+1957,Right,19,0,19,industrial whaling
+1957,Unspecified,21,13,8,industrial whaling
+1958,Blue,1383,132,1251,industrial whaling
+1958,Fin,30693,3224,27469,industrial whaling
+1958,Sperm,20549,9008,11541,industrial whaling
+1958,Humpback,8560,495,8065,industrial whaling
+1958,Sei,4727,1651,3076,industrial whaling
+1958,Bryde's,29,0,29,industrial whaling
+1958,Minke,5276,5265,11,industrial whaling
+1958,Gray,8,8,0,industrial whaling
+1958,Right,3,0,3,industrial whaling
+1958,Unspecified,0,0,0,industrial whaling
+1959,Blue,1094,156,938,industrial whaling
+1959,Fin,28512,2928,25584,industrial whaling
+1959,Sperm,19157,8567,10590,industrial whaling
+1959,Humpback,16246,473,15773,industrial whaling
+1959,Sei,6607,1911,4696,industrial whaling
+1959,Bryde's,43,0,43,industrial whaling
+1959,Minke,3843,3838,5,industrial whaling
+1959,Gray,9,9,0,industrial whaling
+1959,Right,80,1,79,industrial whaling
+1959,Unspecified,0,0,0,industrial whaling
+1960,Blue,1829,86,1743,industrial whaling
+1960,Fin,30245,2946,27299,industrial whaling
+1960,Sperm,20468,8711,11757,industrial whaling
+1960,Humpback,15200,298,14902,industrial whaling
+1960,Sei,7703,1294,6409,industrial whaling
+1960,Bryde's,10,0,10,industrial whaling
+1960,Minke,3994,3991,3,industrial whaling
+1960,Gray,9,9,0,industrial whaling
+1960,Right,6,0,6,industrial whaling
+1960,Unspecified,0,0,0,industrial whaling
+1961,Blue,1237,92,1145,industrial whaling
+1961,Fin,29506,2421,27085,industrial whaling
+1961,Sperm,22688,8230,14458,industrial whaling
+1961,Humpback,7736,526,7210,industrial whaling
+1961,Sei,8220,1025,7195,industrial whaling
+1961,Bryde's,23,0,23,industrial whaling
+1961,Minke,3859,3856,3,industrial whaling
+1961,Gray,4,4,0,industrial whaling
+1961,Right,1358,3,1355,industrial whaling
+1961,Unspecified,8,0,8,industrial whaling
+1962,Blue,1898,150,1748,industrial whaling
+1962,Fin,20561,2651,17910,industrial whaling
+1962,Sperm,24465,8581,15884,industrial whaling
+1962,Humpback,5664,1920,3744,industrial whaling
+1962,Sei,9178,2216,6962,industrial whaling
+1962,Bryde's,269,196,73,industrial whaling
+1962,Minke,4006,3987,19,industrial whaling
+1962,Gray,4,4,0,industrial whaling
+1962,Right,730,3,727,industrial whaling
+1962,Unspecified,0,0,0,industrial whaling
+1963,Blue,2113,605,1508,industrial whaling
+1963,Fin,17943,3725,14218,industrial whaling
+1963,Sperm,34985,13171,21814,industrial whaling
+1963,Humpback,3566,2722,844,industrial whaling
+1963,Sei,13583,2680,10903,industrial whaling
+1963,Bryde's,139,0,139,industrial whaling
+1963,Minke,4203,4083,120,industrial whaling
+1963,Gray,2,2,0,industrial whaling
+1963,Right,377,3,374,industrial whaling
+1963,Unspecified,0,0,0,industrial whaling
+1964,Blue,3603,254,3349,industrial whaling
+1964,Fin,12773,4816,7957,industrial whaling
+1964,Sperm,33703,13093,20610,industrial whaling
+1964,Humpback,1720,1450,270,industrial whaling
+1964,Sei,25753,3789,21964,industrial whaling
+1964,Bryde's,681,0,681,industrial whaling
+1964,Minke,3859,3796,63,industrial whaling
+1964,Gray,20,20,0,industrial whaling
+1964,Right,82,0,82,industrial whaling
+1964,Unspecified,0,0,0,industrial whaling
+1965,Blue,1756,279,1477,industrial whaling
+1965,Fin,7411,3480,3931,industrial whaling
+1965,Sperm,31036,18405,12631,industrial whaling
+1965,Humpback,2733,538,2195,industrial whaling
+1965,Sei,24589,3291,21298,industrial whaling
+1965,Bryde's,428,0,428,industrial whaling
+1965,Minke,3472,3391,81,industrial whaling
+1965,Gray,4,4,0,industrial whaling
+1965,Right,350,0,350,industrial whaling
+1965,Unspecified,1,0,1,industrial whaling
+1966,Blue,726,61,665,industrial whaling
+1966,Fin,7077,3195,3882,industrial whaling
+1966,Sperm,36090,23017,13073,industrial whaling
+1966,Humpback,1178,82,1096,industrial whaling
+1966,Sei,21435,3824,17611,industrial whaling
+1966,Bryde's,153,2,151,industrial whaling
+1966,Minke,3621,3232,389,industrial whaling
+1966,Gray,57,57,0,industrial whaling
+1966,Right,161,0,161,industrial whaling
+1966,Unspecified,3,3,0,industrial whaling
+1967,Blue,558,97,461,industrial whaling
+1967,Fin,5643,3040,2603,industrial whaling
+1967,Sperm,30801,20890,9911,industrial whaling
+1967,Humpback,1034,106,928,industrial whaling
+1967,Sei,21620,5208,16412,industrial whaling
+1967,Bryde's,95,22,73,industrial whaling
+1967,Minke,4384,3266,1118,industrial whaling
+1967,Gray,99,99,0,industrial whaling
+1967,Right,4,0,4,industrial whaling
+1967,Unspecified,1,1,0,industrial whaling
+1968,Blue,730,56,674,industrial whaling
+1968,Fin,6257,2497,3760,industrial whaling
+1968,Sperm,28290,18967,9323,industrial whaling
+1968,Humpback,51,46,5,industrial whaling
+1968,Sei,16752,5073,11679,industrial whaling
+1968,Bryde's,179,171,8,industrial whaling
+1968,Minke,4425,3795,630,industrial whaling
+1968,Gray,66,66,0,industrial whaling
+1968,Right,2,2,0,industrial whaling
+1968,Unspecified,0,0,0,industrial whaling
+1969,Blue,977,51,926,industrial whaling
+1969,Fin,5184,2053,3131,industrial whaling
+1969,Sperm,32421,20128,12293,industrial whaling
+1969,Humpback,13,12,1,industrial whaling
+1969,Sei,16144,5039,11105,industrial whaling
+1969,Bryde's,122,89,33,industrial whaling
+1969,Minke,4302,3532,770,industrial whaling
+1969,Gray,74,74,0,industrial whaling
+1969,Right,78,0,78,industrial whaling
+1969,Unspecified,0,0,0,industrial whaling
+1970,Blue,855,20,835,industrial whaling
+1970,Fin,5261,1839,3422,industrial whaling
+1970,Sperm,28763,16131,12632,industrial whaling
+1970,Humpback,28,28,0,industrial whaling
+1970,Sei,13397,3966,9431,industrial whaling
+1970,Bryde's,92,73,19,industrial whaling
+1970,Minke,4727,3812,915,industrial whaling
+1970,Gray,0,0,0,industrial whaling
+1970,Right,2,0,2,industrial whaling
+1970,Unspecified,1,0,1,industrial whaling
+1971,Blue,552,8,544,industrial whaling
+1971,Fin,3748,1424,2324,industrial whaling
+1971,Sperm,29047,11974,17073,industrial whaling
+1971,Humpback,24,21,3,industrial whaling
+1971,Sei,10687,3221,7466,industrial whaling
+1971,Bryde's,767,281,486,industrial whaling
+1971,Minke,7926,3764,4162,industrial whaling
+1971,Gray,0,0,0,industrial whaling
+1971,Right,2,0,2,industrial whaling
+1971,Unspecified,0,0,0,industrial whaling
+1972,Blue,7,0,7,industrial whaling
+1972,Fin,3286,1464,1822,industrial whaling
+1972,Sperm,20288,6977,13311,industrial whaling
+1972,Humpback,5,0,5,industrial whaling
+1972,Sei,7011,2638,4373,industrial whaling
+1972,Bryde's,138,130,8,industrial whaling
+1972,Minke,11080,4497,6583,industrial whaling
+1972,Gray,0,0,0,industrial whaling
+1972,Right,0,0,0,industrial whaling
+1972,Unspecified,1,1,0,industrial whaling
+1973,Blue,2,1,1,industrial whaling
+1973,Fin,2163,822,1341,industrial whaling
+1973,Sperm,19744,7036,12708,industrial whaling
+1973,Humpback,4,0,4,industrial whaling
+1973,Sei,6930,2004,4926,industrial whaling
+1973,Bryde's,390,73,317,industrial whaling
+1973,Minke,12471,3930,8541,industrial whaling
+1973,Gray,0,0,0,industrial whaling
+1973,Right,2,2,0,industrial whaling
+1973,Unspecified,0,0,0,industrial whaling
+1974,Blue,0,0,0,industrial whaling
+1974,Fin,1901,875,1026,industrial whaling
+1974,Sperm,22843,8805,14038,industrial whaling
+1974,Humpback,14,10,4,industrial whaling
+1974,Sei,5742,1336,4406,industrial whaling
+1974,Bryde's,1172,705,467,industrial whaling
+1974,Minke,11562,3525,8037,industrial whaling
+1974,Gray,0,0,0,industrial whaling
+1974,Right,1,1,0,industrial whaling
+1974,Unspecified,0,0,0,industrial whaling
+1975,Blue,0,0,0,industrial whaling
+1975,Fin,791,558,233,industrial whaling
+1975,Sperm,19305,8508,10797,industrial whaling
+1975,Humpback,8,0,8,industrial whaling
+1975,Sei,2971,699,2272,industrial whaling
+1975,Bryde's,1238,804,434,industrial whaling
+1975,Minke,10728,3543,7185,industrial whaling
+1975,Gray,0,0,0,industrial whaling
+1975,Right,0,0,0,industrial whaling
+1975,Unspecified,0,0,0,industrial whaling
+1976,Blue,1,1,0,industrial whaling
+1976,Fin,569,561,8,industrial whaling
+1976,Sperm,14464,7798,6666,industrial whaling
+1976,Humpback,5,1,4,industrial whaling
+1976,Sei,1911,13,1898,industrial whaling
+1976,Bryde's,1595,972,623,industrial whaling
+1976,Minke,12731,4055,8676,industrial whaling
+1976,Gray,0,0,0,industrial whaling
+1976,Right,0,0,0,industrial whaling
+1976,Unspecified,0,0,0,industrial whaling
+1977,Blue,2,2,0,industrial whaling
+1977,Fin,432,430,2,industrial whaling
+1977,Sperm,12722,6696,6026,industrial whaling
+1977,Humpback,4,0,4,industrial whaling
+1977,Sei,729,139,590,industrial whaling
+1977,Bryde's,1227,721,506,industrial whaling
+1977,Minke,9612,3612,6000,industrial whaling
+1977,Gray,0,0,0,industrial whaling
+1977,Right,1,1,0,industrial whaling
+1977,Unspecified,0,0,0,industrial whaling
+1978,Blue,3,3,0,industrial whaling
+1978,Fin,945,945,0,industrial whaling
+1978,Sperm,10542,4861,5681,industrial whaling
+1978,Humpback,11,0,11,industrial whaling
+1978,Sei,240,139,101,industrial whaling
+1978,Bryde's,797,380,417,industrial whaling
+1978,Minke,9444,3288,6156,industrial whaling
+1978,Gray,0,0,0,industrial whaling
+1978,Right,0,0,0,industrial whaling
+1978,Unspecified,4,4,0,industrial whaling
+1979,Blue,0,0,0,industrial whaling
+1979,Fin,851,851,0,industrial whaling
+1979,Sperm,4446,3643,803,industrial whaling
+1979,Humpback,0,0,0,industrial whaling
+1979,Sei,163,98,65,industrial whaling
+1979,Bryde's,1101,801,300,industrial whaling
+1979,Minke,11421,3524,7897,industrial whaling
+1979,Gray,0,0,0,industrial whaling
+1979,Right,0,0,0,industrial whaling
+1979,Unspecified,0,0,0,industrial whaling
+1980,Blue,0,0,0,industrial whaling
+1980,Fin,459,459,0,industrial whaling
+1980,Sperm,2091,1517,574,industrial whaling
+1980,Humpback,0,0,0,industrial whaling
+1980,Sei,103,103,0,industrial whaling
+1980,Bryde's,966,755,211,industrial whaling
+1980,Minke,10699,3557,7142,industrial whaling
+1980,Gray,0,0,0,industrial whaling
+1980,Right,0,0,0,industrial whaling
+1980,Unspecified,3,3,0,industrial whaling
+1981,Blue,0,0,0,industrial whaling
+1981,Fin,404,404,0,industrial whaling
+1981,Sperm,1452,1163,289,industrial whaling
+1981,Humpback,0,0,0,industrial whaling
+1981,Sei,100,100,0,industrial whaling
+1981,Bryde's,647,485,162,industrial whaling
+1981,Minke,11115,3212,7903,industrial whaling
+1981,Gray,0,0,0,industrial whaling
+1981,Right,0,0,0,industrial whaling
+1981,Unspecified,4,4,0,industrial whaling
+1982,Blue,0,0,0,industrial whaling
+1982,Fin,347,347,0,industrial whaling
+1982,Sperm,621,621,0,industrial whaling
+1982,Humpback,0,0,0,industrial whaling
+1982,Sei,71,71,0,industrial whaling
+1982,Bryde's,802,482,320,industrial whaling
+1982,Minke,10692,3391,7301,industrial whaling
+1982,Gray,0,0,0,industrial whaling
+1982,Right,0,0,0,industrial whaling
+1982,Unspecified,3,3,0,industrial whaling
+1983,Blue,0,0,0,industrial whaling
+1983,Fin,270,269,1,industrial whaling
+1983,Sperm,414,414,0,industrial whaling
+1983,Humpback,0,0,0,industrial whaling
+1983,Sei,100,100,0,industrial whaling
+1983,Bryde's,878,545,333,industrial whaling
+1983,Minke,9528,2848,6680,industrial whaling
+1983,Gray,0,0,0,industrial whaling
+1983,Right,0,0,0,industrial whaling
+1983,Unspecified,3,3,0,industrial whaling
+1984,Blue,0,0,0,industrial whaling
+1984,Fin,271,271,0,industrial whaling
+1984,Sperm,454,454,0,industrial whaling
+1984,Humpback,0,0,0,industrial whaling
+1984,Sei,95,95,0,industrial whaling
+1984,Bryde's,528,528,0,industrial whaling
+1984,Minke,7321,1753,5568,industrial whaling
+1984,Gray,0,0,0,industrial whaling
+1984,Right,0,0,0,industrial whaling
+1984,Unspecified,0,0,0,industrial whaling
+1985,Blue,0,0,0,industrial whaling
+1985,Fin,210,210,0,industrial whaling
+1985,Sperm,400,400,0,industrial whaling
+1985,Humpback,0,0,0,industrial whaling
+1985,Sei,38,38,0,industrial whaling
+1985,Bryde's,357,357,0,industrial whaling
+1985,Minke,6932,1365,5567,industrial whaling
+1985,Gray,0,0,0,industrial whaling
+1985,Right,0,0,0,industrial whaling
+1985,Unspecified,0,0,0,industrial whaling
+1986,Blue,0,,,all reported whaling
+1986,Fin,85,,,all reported whaling
+1986,Sperm,209,,,all reported whaling
+1986,Humpback,2,,,all reported whaling
+1986,Sei,40,,,all reported whaling
+1986,Bryde's,317,,,all reported whaling
+1986,Minke,5875,,,all reported whaling
+1986,Gray,171,,,all reported whaling
+1986,Bowhead,28,,,all reported whaling
+1986,Right,0,,,all reported whaling
+1986,Unspecified,0,,,all reported whaling
+1987,Blue,0,,,all reported whaling
+1987,Fin,89,,,all reported whaling
+1987,Sperm,198,,,all reported whaling
+1987,Humpback,2,,,all reported whaling
+1987,Sei,20,,,all reported whaling
+1987,Bryde's,317,,,all reported whaling
+1987,Minke,1040,,,all reported whaling
+1987,Gray,159,,,all reported whaling
+1987,Bowhead,31,,,all reported whaling
+1987,Right,0,,,all reported whaling
+1987,Unspecified,0,,,all reported whaling
+1988,Blue,0,,,all reported whaling
+1988,Fin,77,,,all reported whaling
+1988,Sperm,7,,,all reported whaling
+1988,Humpback,2,,,all reported whaling
+1988,Sei,14,,,all reported whaling
+1988,Bryde's,0,,,all reported whaling
+1988,Minke,389,,,all reported whaling
+1988,Gray,151,,,all reported whaling
+1988,Bowhead,29,,,all reported whaling
+1988,Right,0,,,all reported whaling
+1988,Unspecified,0,,,all reported whaling
+1989,Blue,0,,,all reported whaling
+1989,Fin,82,,,all reported whaling
+1989,Sperm,4,,,all reported whaling
+1989,Humpback,2,,,all reported whaling
+1989,Sei,2,,,all reported whaling
+1989,Bryde's,0,,,all reported whaling
+1989,Minke,422,,,all reported whaling
+1989,Gray,180,,,all reported whaling
+1989,Bowhead,26,,,all reported whaling
+1989,Right,0,,,all reported whaling
+1989,Unspecified,0,,,all reported whaling
+1990,Blue,0,,,all reported whaling
+1990,Fin,20,,,all reported whaling
+1990,Sperm,12,,,all reported whaling
+1990,Humpback,1,,,all reported whaling
+1990,Sei,0,,,all reported whaling
+1990,Bryde's,0,,,all reported whaling
+1990,Minke,424,,,all reported whaling
+1990,Gray,162,,,all reported whaling
+1990,Bowhead,44,,,all reported whaling
+1990,Right,0,,,all reported whaling
+1990,Unspecified,0,,,all reported whaling
+1991,Blue,0,,,all reported whaling
+1991,Fin,18,,,all reported whaling
+1991,Sperm,14,,,all reported whaling
+1991,Humpback,1,,,all reported whaling
+1991,Sei,0,,,all reported whaling
+1991,Bryde's,0,,,all reported whaling
+1991,Minke,395,,,all reported whaling
+1991,Gray,169,,,all reported whaling
+1991,Bowhead,48,,,all reported whaling
+1991,Right,0,,,all reported whaling
+1991,Unspecified,0,,,all reported whaling
+1992,Blue,0,,,all reported whaling
+1992,Fin,22,,,all reported whaling
+1992,Sperm,7,,,all reported whaling
+1992,Humpback,3,,,all reported whaling
+1992,Sei,0,,,all reported whaling
+1992,Bryde's,0,,,all reported whaling
+1992,Minke,543,,,all reported whaling
+1992,Gray,0,,,all reported whaling
+1992,Bowhead,50,,,all reported whaling
+1992,Right,0,,,all reported whaling
+1992,Unspecified,0,,,all reported whaling
+1993,Blue,0,,,all reported whaling
+1993,Fin,14,,,all reported whaling
+1993,Sperm,10,,,all reported whaling
+1993,Humpback,2,,,all reported whaling
+1993,Sei,0,,,all reported whaling
+1993,Bryde's,0,,,all reported whaling
+1993,Minke,672,,,all reported whaling
+1993,Gray,0,,,all reported whaling
+1993,Bowhead,52,,,all reported whaling
+1993,Right,0,,,all reported whaling
+1993,Unspecified,0,,,all reported whaling
+1994,Blue,0,,,all reported whaling
+1994,Fin,22,,,all reported whaling
+1994,Sperm,27,,,all reported whaling
+1994,Humpback,0,,,all reported whaling
+1994,Sei,0,,,all reported whaling
+1994,Bryde's,0,,,all reported whaling
+1994,Minke,740,,,all reported whaling
+1994,Gray,44,,,all reported whaling
+1994,Bowhead,47,,,all reported whaling
+1994,Right,0,,,all reported whaling
+1994,Unspecified,0,,,all reported whaling
+1995,Blue,0,,,all reported whaling
+1995,Fin,12,,,all reported whaling
+1995,Sperm,38,,,all reported whaling
+1995,Humpback,0,,,all reported whaling
+1995,Sei,0,,,all reported whaling
+1995,Bryde's,0,,,all reported whaling
+1995,Minke,920,,,all reported whaling
+1995,Gray,92,,,all reported whaling
+1995,Bowhead,57,,,all reported whaling
+1995,Right,0,,,all reported whaling
+1995,Unspecified,0,,,all reported whaling
+1996,Blue,0,,,all reported whaling
+1996,Fin,19,,,all reported whaling
+1996,Sperm,18,,,all reported whaling
+1996,Humpback,2,,,all reported whaling
+1996,Sei,0,,,all reported whaling
+1996,Bryde's,0,,,all reported whaling
+1996,Minke,1084,,,all reported whaling
+1996,Gray,43,,,all reported whaling
+1996,Bowhead,45,,,all reported whaling
+1996,Right,0,,,all reported whaling
+1996,Unspecified,0,,,all reported whaling
+1997,Blue,0,,,all reported whaling
+1997,Fin,13,,,all reported whaling
+1997,Sperm,22,,,all reported whaling
+1997,Humpback,0,,,all reported whaling
+1997,Sei,0,,,all reported whaling
+1997,Bryde's,0,,,all reported whaling
+1997,Minke,1203,,,all reported whaling
+1997,Gray,79,,,all reported whaling
+1997,Bowhead,66,,,all reported whaling
+1997,Right,0,,,all reported whaling
+1997,Unspecified,0,,,all reported whaling
+1998,Blue,0,,,all reported whaling
+1998,Fin,11,,,all reported whaling
+1998,Sperm,31,,,all reported whaling
+1998,Humpback,2,,,all reported whaling
+1998,Sei,0,,,all reported whaling
+1998,Bryde's,1,,,all reported whaling
+1998,Minke,1290,,,all reported whaling
+1998,Gray,125,,,all reported whaling
+1998,Bowhead,56,,,all reported whaling
+1998,Right,0,,,all reported whaling
+1998,Unspecified,0,,,all reported whaling
+1999,Blue,0,,,all reported whaling
+1999,Fin,9,,,all reported whaling
+1999,Sperm,6,,,all reported whaling
+1999,Humpback,4,,,all reported whaling
+1999,Sei,0,,,all reported whaling
+1999,Bryde's,0,,,all reported whaling
+1999,Minke,1317,,,all reported whaling
+1999,Gray,124,,,all reported whaling
+1999,Bowhead,48,,,all reported whaling
+1999,Right,0,,,all reported whaling
+1999,Unspecified,0,,,all reported whaling
+2000,Blue,0,,,all reported whaling
+2000,Fin,7,,,all reported whaling
+2000,Sperm,15,,,all reported whaling
+2000,Humpback,2,,,all reported whaling
+2000,Sei,0,,,all reported whaling
+2000,Bryde's,44,,,all reported whaling
+2000,Minke,1128,,,all reported whaling
+2000,Gray,115,,,all reported whaling
+2000,Bowhead,49,,,all reported whaling
+2000,Right,0,,,all reported whaling
+2000,Unspecified,0,,,all reported whaling
+2001,Blue,0,,,all reported whaling
+2001,Fin,8,,,all reported whaling
+2001,Sperm,43,,,all reported whaling
+2001,Humpback,4,,,all reported whaling
+2001,Sei,1,,,all reported whaling
+2001,Bryde's,50,,,all reported whaling
+2001,Minke,1261,,,all reported whaling
+2001,Gray,112,,,all reported whaling
+2001,Bowhead,76,,,all reported whaling
+2001,Right,0,,,all reported whaling
+2001,Unspecified,0,,,all reported whaling
+2002,Blue,0,,,all reported whaling
+2002,Fin,13,,,all reported whaling
+2002,Sperm,33,,,all reported whaling
+2002,Humpback,4,,,all reported whaling
+2002,Sei,40,,,all reported whaling
+2002,Bryde's,50,,,all reported whaling
+2002,Minke,1377,,,all reported whaling
+2002,Gray,131,,,all reported whaling
+2002,Bowhead,54,,,all reported whaling
+2002,Right,0,,,all reported whaling
+2002,Unspecified,0,,,all reported whaling
+2003,Blue,0,,,all reported whaling
+2003,Fin,9,,,all reported whaling
+2003,Sperm,28,,,all reported whaling
+2003,Humpback,2,,,all reported whaling
+2003,Sei,50,,,all reported whaling
+2003,Bryde's,50,,,all reported whaling
+2003,Minke,1482,,,all reported whaling
+2003,Gray,128,,,all reported whaling
+2003,Bowhead,44,,,all reported whaling
+2003,Right,0,,,all reported whaling
+2003,Unspecified,0,,,all reported whaling
+2004,Blue,0,,,all reported whaling
+2004,Fin,13,,,all reported whaling
+2004,Sperm,17,,,all reported whaling
+2004,Humpback,1,,,all reported whaling
+2004,Sei,100,,,all reported whaling
+2004,Bryde's,51,,,all reported whaling
+2004,Minke,1368,,,all reported whaling
+2004,Gray,111,,,all reported whaling
+2004,Bowhead,45,,,all reported whaling
+2004,Right,0,,,all reported whaling
+2004,Unspecified,0,,,all reported whaling
+2005,Blue,0,,,all reported whaling
+2005,Fin,23,,,all reported whaling
+2005,Sperm,10,,,all reported whaling
+2005,Humpback,1,,,all reported whaling
+2005,Sei,100,,,all reported whaling
+2005,Bryde's,51,,,all reported whaling
+2005,Minke,1939,,,all reported whaling
+2005,Gray,124,,,all reported whaling
+2005,Bowhead,71,,,all reported whaling
+2005,Right,0,,,all reported whaling
+2005,Unspecified,0,,,all reported whaling
+2006,Blue,0,,,all reported whaling
+2006,Fin,21,,,all reported whaling
+2006,Sperm,10,,,all reported whaling
+2006,Humpback,2,,,all reported whaling
+2006,Sei,102,,,all reported whaling
+2006,Bryde's,51,,,all reported whaling
+2006,Minke,1497,,,all reported whaling
+2006,Gray,134,,,all reported whaling
+2006,Bowhead,42,,,all reported whaling
+2006,Right,0,,,all reported whaling
+2006,Unspecified,0,,,all reported whaling
+2007,Blue,0,,,all reported whaling
+2007,Fin,12,,,all reported whaling
+2007,Sperm,46,,,all reported whaling
+2007,Humpback,1,,,all reported whaling
+2007,Sei,100,,,all reported whaling
+2007,Bryde's,50,,,all reported whaling
+2007,Minke,1592,,,all reported whaling
+2007,Gray,132,,,all reported whaling
+2007,Bowhead,63,,,all reported whaling
+2007,Right,0,,,all reported whaling
+2007,Unspecified,0,,,all reported whaling
+2008,Blue,0,,,all reported whaling
+2008,Fin,15,,,all reported whaling
+2008,Sperm,36,,,all reported whaling
+2008,Humpback,2,,,all reported whaling
+2008,Sei,100,,,all reported whaling
+2008,Bryde's,50,,,all reported whaling
+2008,Minke,1585,,,all reported whaling
+2008,Gray,130,,,all reported whaling
+2008,Bowhead,56,,,all reported whaling
+2008,Right,0,,,all reported whaling
+2008,Unspecified,0,,,all reported whaling
+2009,Blue,0,,,all reported whaling
+2009,Fin,136,,,all reported whaling
+2009,Sperm,6,,,all reported whaling
+2009,Humpback,2,,,all reported whaling
+2009,Sei,101,,,all reported whaling
+2009,Bryde's,50,,,all reported whaling
+2009,Minke,1421,,,all reported whaling
+2009,Gray,116,,,all reported whaling
+2009,Bowhead,45,,,all reported whaling
+2009,Right,0,,,all reported whaling
+2009,Unspecified,0,,,all reported whaling
+2010,Blue,0,,,all reported whaling
+2010,Fin,156,,,all reported whaling
+2010,Sperm,25,,,all reported whaling
+2010,Humpback,12,,,all reported whaling
+2010,Sei,100,,,all reported whaling
+2010,Bryde's,51,,,all reported whaling
+2010,Minke,1025,,,all reported whaling
+2010,Gray,118,,,all reported whaling
+2010,Bowhead,80,,,all reported whaling
+2010,Right,0,,,all reported whaling
+2010,Unspecified,0,,,all reported whaling
+2011,Blue,0,,,all reported whaling
+2011,Fin,6,,,all reported whaling
+2011,Sperm,15,,,all reported whaling
+2011,Humpback,10,,,all reported whaling
+2011,Sei,96,,,all reported whaling
+2011,Bryde's,50,,,all reported whaling
+2011,Minke,1193,,,all reported whaling
+2011,Gray,130,,,all reported whaling
+2011,Bowhead,55,,,all reported whaling
+2011,Right,0,,,all reported whaling
+2011,Unspecified,0,,,all reported whaling
+2012,Blue,0,,,all reported whaling
+2012,Fin,5,,,all reported whaling
+2012,Sperm,6,,,all reported whaling
+2012,Humpback,12,,,all reported whaling
+2012,Sei,100,,,all reported whaling
+2012,Bryde's,34,,,all reported whaling
+2012,Minke,959,,,all reported whaling
+2012,Gray,143,,,all reported whaling
+2012,Bowhead,72,,,all reported whaling
+2012,Right,0,,,all reported whaling
+2012,Unspecified,0,,,all reported whaling
+2013,Blue,0,,,all reported whaling
+2013,Fin,143,,,all reported whaling
+2013,Sperm,19,,,all reported whaling
+2013,Humpback,12,,,all reported whaling
+2013,Sei,100,,,all reported whaling
+2013,Bryde's,28,,,all reported whaling
+2013,Minke,1168,,,all reported whaling
+2013,Gray,127,,,all reported whaling
+2013,Bowhead,61,,,all reported whaling
+2013,Right,0,,,all reported whaling
+2013,Unspecified,0,,,all reported whaling
+2014,Blue,0,,,all reported whaling
+2014,Fin,149,,,all reported whaling
+2014,Sperm,31,,,all reported whaling
+2014,Humpback,9,,,all reported whaling
+2014,Sei,90,,,all reported whaling
+2014,Bryde's,25,,,all reported whaling
+2014,Minke,1009,,,all reported whaling
+2014,Gray,124,,,all reported whaling
+2014,Bowhead,55,,,all reported whaling
+2014,Right,0,,,all reported whaling
+2014,Unspecified,0,,,all reported whaling
+2015,Blue,0,,,all reported whaling
+2015,Fin,168,,,all reported whaling
+2015,Sperm,7,,,all reported whaling
+2015,Humpback,7,,,all reported whaling
+2015,Sei,90,,,all reported whaling
+2015,Bryde's,25,,,all reported whaling
+2015,Minke,1247,,,all reported whaling
+2015,Gray,125,,,all reported whaling
+2015,Bowhead,52,,,all reported whaling
+2015,Right,0,,,all reported whaling
+2015,Unspecified,1,,,all reported whaling
+2016,Blue,0,,,all reported whaling
+2016,Fin,9,,,all reported whaling
+2016,Sperm,12,,,all reported whaling
+2016,Humpback,6,,,all reported whaling
+2016,Sei,90,,,all reported whaling
+2016,Bryde's,26,,,all reported whaling
+2016,Minke,1174,,,all reported whaling
+2016,Gray,120,,,all reported whaling
+2016,Bowhead,63,,,all reported whaling
+2016,Right,0,,,all reported whaling
+2016,Unspecified,0,,,all reported whaling
+2017,Blue,0,,,all reported whaling
+2017,Fin,8,,,all reported whaling
+2017,Sperm,27,,,all reported whaling
+2017,Humpback,3,,,all reported whaling
+2017,Sei,134,,,all reported whaling
+2017,Bryde's,0,,,all reported whaling
+2017,Minke,1056,,,all reported whaling
+2017,Gray,120,,,all reported whaling
+2017,Bowhead,59,,,all reported whaling
+2017,Right,0,,,all reported whaling
+2017,Unspecified,0,,,all reported whaling
+2018,Blue,0,,,all reported whaling
+2018,Fin,153,,,all reported whaling
+2018,Sperm,15,,,all reported whaling
+2018,Humpback,6,,,all reported whaling
+2018,Sei,135,,,all reported whaling
+2018,Bryde's,0,,,all reported whaling
+2018,Minke,1085,,,all reported whaling
+2018,Gray,108,,,all reported whaling
+2018,Bowhead,71,,,all reported whaling
+2018,Right,0,,,all reported whaling
+2018,Unspecified,0,,,all reported whaling
+2019,Blue,0,,,all reported whaling
+2019,Fin,8,,,all reported whaling
+2019,Sperm,18,,,all reported whaling
+2019,Humpback,7,,,all reported whaling
+2019,Sei,25,,,all reported whaling
+2019,Bryde's,187,,,all reported whaling
+2019,Minke,729,,,all reported whaling
+2019,Gray,137,,,all reported whaling
+2019,Bowhead,41,,,all reported whaling
+2019,Right,0,,,all reported whaling
+2019,Unspecified,0,,,all reported whaling
+2020,Blue,0,,,all reported whaling
+2020,Fin,3,,,all reported whaling
+2020,Sperm,18,,,all reported whaling
+2020,Humpback,4,,,all reported whaling
+2020,Sei,25,,,all reported whaling
+2020,Bryde's,187,,,all reported whaling
+2020,Minke,782,,,all reported whaling
+2020,Gray,136,,,all reported whaling
+2020,Bowhead,70,,,all reported whaling
+2020,Right,0,,,all reported whaling
+2020,Unspecified,0,,,all reported whaling
+2021,Blue,0,,,all reported whaling
+2021,Fin,2,,,all reported whaling
+2021,Sperm,18,,,all reported whaling
+2021,Humpback,6,,,all reported whaling
+2021,Sei,25,,,all reported whaling
+2021,Bryde's,187,,,all reported whaling
+2021,Minke,879,,,all reported whaling
+2021,Gray,127,,,all reported whaling
+2021,Bowhead,72,,,all reported whaling
+2021,Right,0,,,all reported whaling
+2021,Unspecified,0,,,all reported whaling
+2022,Blue,0,,,all reported whaling
+2022,Fin,152,,,all reported whaling
+2022,Sperm,0,,,all reported whaling
+2022,Humpback,2,,,all reported whaling
+2022,Sei,25,,,all reported whaling
+2022,Bryde's,187,,,all reported whaling
+2022,Minke,810,,,all reported whaling
+2022,Gray,124,,,all reported whaling
+2022,Bowhead,72,,,all reported whaling
+2022,Right,0,,,all reported whaling
+2022,Unspecified,0,,,all reported whaling
+2023,Blue,0,,,all reported whaling
+2023,Fin,26,,,all reported whaling
+2023,Sperm,0,,,all reported whaling
+2023,Humpback,4,,,all reported whaling
+2023,Sei,24,,,all reported whaling
+2023,Bryde's,187,,,all reported whaling
+2023,Minke,790,,,all reported whaling
+2023,Gray,130,,,all reported whaling
+2023,Bowhead,59,,,all reported whaling
+2023,Right,0,,,all reported whaling
+2023,Unspecified,0,,,all reported whaling
+2024,Blue,0,,,all reported whaling
+2024,Fin,32,,,all reported whaling
+2024,Sperm,0,,,all reported whaling
+2024,Humpback,2,,,all reported whaling
+2024,Sei,26,,,all reported whaling
+2024,Bryde's,179,,,all reported whaling
+2024,Minke,646,,,all reported whaling
+2024,Gray,132,,,all reported whaling
+2024,Bowhead,68,,,all reported whaling
+2024,Right,0,,,all reported whaling
+2024,Unspecified,0,,,all reported whaling
